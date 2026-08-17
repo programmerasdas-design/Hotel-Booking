@@ -1,0 +1,1041 @@
+Booking_ID,Customer_Name,Hotel,City,Room_Type,Booking_Status,Nights,Price_Per_Night,Customer_Rating,Payment_Method,Booking_Date,Guests
+137,Nour,Marriot,Alex,Single,Cancelled,10,2042.0,3.0,wallet,11-01-2025,5
+629,Aya,HILTON,Mansoura,Single,Confirmed,6,3328.0,4.0,wallet,05-17-2025,-1
+185,Mohamed,Hilton,Cairo,Single,Confirmed,-2,4380.0,5.0,,18/09/2025,2
+32,Mohamed,Marriot,Mansoura,Single,Confirmed,7,2766.0,1.0,Cash,21/11/2025,3
+678,Aya,Four Seasons,Asyut,Double,Pending,5,1195.0,1.0,card,2025-06-29,1
+937,Mostafa,Marriott,Giza,Suite,Cancelled,8,2154.0,5.0,CASH,27/12/2025,1
+290,Hassan,FourSeason,Alex,Single,Cancelled,3,1478.0,1.0,,2025-08-11,6
+328,Sara,Four Seasons,Asyut,Deluxe,Pending,9,4924.0,3.0,card,2025-01-28,3
+492,Mariam,hilton,CAIRO,Suite,Confirmed,2,4786.0,1.0,Cash,03-20-2025,2
+395,Ahmed,Hilton,GIZA,Suite,Confirmed,10,4129.0,2.0,Crad,06-10-2025,5
+667,Aya,Marriott,Giza,Double,Cancelled,7,1333.0,2.0,cash,09-25-2025,3
+546,Mohamed,hilton,Cairo,Single,Pending,6,3296.0,4.0,Cash,06-03-2025,2
+870,Laila,Sheraton,Asyut,Suite,Cancelled,8,1394.0,2.0,cash,2025-04-13,3
+762,Nour,Sheraton,Alexandria,Double,Cancelled,8,1559.0,5.0,cash,09-08-2025,6
+257,Ahmed,hilton,giza,Single,Pending,3,2498.0,5.0,CASH,2025-12-30,5
+77,Mahmoud,FourSeason,giza,Double,Cancelled,2,4961.0,2.0,CASH,30/04/2025,3
+774,Mona,hilton,Alexandria,Single,Pending,1,2941.0,4.0,cash,2025-03-28,3
+851,Mahmoud,Marriott,Mansoura,Double,Pending,7,2495.0,5.0,cash,01-11-2025,1
+332,Sara,Sheraton, Cairo ,Single,Cancelled,8,4309.0,3.0,Card,09/07/2025,3
+630,Hassan,Sherton,giza,Suite,Cancelled,10,3515.0,1.0,Card,2025-09-27,4
+969,Laila,Steigenberger,Alex,Suite,Pending,4,3970.0,2.0,card,08-21-2025,1
+812,Sara,hilton,Alex,Deluxe,Pending,4,878.0,5.0,Card,07-13-2025,5
+378,Ahmed,Hilton,giza,Double,Pending,8,4561.0,2.0,cash,10-13-2025,4
+723,Omar,Marriott,Mansoura,Deluxe,Cancelled,5,1575.0,3.0,cash,11-28-2025,3
+623,Ali,Sherton,Cairo,Deluxe,Confirmed,3,3436.0,3.0,Card,2025-09-11,6
+430,Mona,FourSeason,giza,Single,Pending,5,-1000.0,2.0,wallet,22/09/2025,5
+917,Khaled,Sheraton,Cario,Suite,Confirmed,7,4559.0,4.0,,08/02/2025,3
+87,Youssef,Marriot,Cario,Double,Cancelled,4,4663.0,2.0,cash,05/09/2025,3
+319,Ali,hilton,GIZA,Deluxe,Pending,2,3257.0,3.0,Crad,27/09/2025,2
+591,Laila,Marriott,Giza,Double,Cancelled,10,,1.0,CASH,2025-11-23,3
+175,Aya,,Alex,Deluxe,Pending,1,4579.0,5.0,card,23/10/2025,6
+209,Mona,Marriot,Giza,Deluxe,Confirmed,8,,5.0,Wallet,04-16-2025,4
+520,Omar,HILTON,Mansoura,Suite,Cancelled,9,1579.0,2.0,CASH,05-04-2025,5
+971,Sara,HILTON,CAIRO,Double,Confirmed,6,3975.0,2.0,card,28/08/2025,1
+954,Mariam,Marriott,Cario,Deluxe,Confirmed,1,2337.0,1.0,Card,02-22-2025,4
+114,Mariam,Marriot,giza,Single,Confirmed,8,3790.0,4.0,,12-04-2025,4
+440,Mohamed,Marriot,,Suite,Pending,6,3761.0,2.0,cash,07-09-2025,6
+555,Mahmoud,Steigenberger,Cairo,Suite,Pending,4,3128.0,2.0,Card,02-22-2025,3
+540,Sara,hilton,CAIRO,Single,Cancelled,9,1031.0,3.0,wallet,17/02/2025,2
+60,Mona,Four Seasons,Giza,Suite,Pending,10,1491.0,5.0,Cash,2025-04-12,3
+549,Youssef,FourSeason,giza,Suite,Cancelled,2,34218.0,,Cash,2025-10-02,3
+695,Aya,Four Seasons,Mansoura,Double,Cancelled,8,3512.0,3.0,Cash,05/08/2025,6
+690,Mahmoud,,giza,Double,Pending,1,4480.0,1.0,Cash,15/01/2025,1
+200,Ali,hilton,Mansoura,Deluxe,Pending,9,4795.0,4.0,CASH,10-18-2025,5
+779,Ahmed,Marriot,Alex,Suite,Pending,3,504.0,1.0,wallet,2025-08-20,3
+735,Omar,Marriot,CAIRO,Single,Confirmed,3,1748.0,4.0,wallet,04/06/2025,4
+443,Mona,Hilton,GIZA,Deluxe,Cancelled,10,4768.0,3.0,Cash,2025-07-09,2
+517,Mohamed,Hilton,Cairo,Double,Pending,5,,4.0,Wallet,14/09/2025,6
+948,Hassan,Sheraton, Cairo ,Double,Confirmed,4,4518.0,2.0,card,2025-09-03,1
+281,Mahmoud,Sheraton,giza,Double,Confirmed,62,569.0,5.0,CASH,12/03/2025,4
+322,Mostafa,FourSeason,Asyut,Single,Cancelled,-2,3212.0,1.0,Card,05/11/2025,3
+50,Youssef,Steigenberger,cairo,Suite,Pending,2,1633.0,2.0,Card,01/01/2026,4
+888,Khaled,Four Seasons,GIZA,Double,Pending,1,34218.0,4.0,,2025-06-20,3
+110,Youssef,Marriott,Cario,Double,Pending,4,2408.0,3.0,,03-06-2025,5
+981,Mahmoud,Marriot,Mansoura,Deluxe,Cancelled,8,1650.0,1.0,wallet,04-02-2025,1
+900,Youssef,Sheraton,Giza,Suite,Confirmed,2,1521.0,5.0,card,03-07-2025,3
+679,Ahmed,Sherton,cairo,Single,Cancelled,7,4716.0,4.0,card,2025-06-22,1
+962,Laila,HILTON,,Double,Pending,2,2426.0,3.0,Cash,02-12-2025,2
+11,Mohamed,Marriot,Giza,Single,Confirmed,-2,1810.0,4.0,cash,2025-04-23,4
+502,Sara,Sheraton,Alexandria,Suite,Cancelled,10,2546.0,2.0,card,20/01/2025,3
+524,Youssef,FourSeason,Asyut,Double,Pending,1,3443.0,1.0,wallet,10-18-2025,2
+662,Mostafa,Sherton,GIZA,Deluxe,Cancelled,10,2016.0,4.0,cash,2025-02-20,2
+71,Laila,Sheraton,giza,Deluxe,Confirmed,1,2829.0,4.0,wallet,11/10/2025,4
+60,Mona,Four Seasons,Giza,Suite,Pending,10,1491.0,5.0,Cash,2025-04-12,3
+627,Sara,Marriot,Alex,Single,Cancelled,6,1935.0,5.0,cash,26/02/2025,5
+262,Ali,Four Seasons,Mansoura,Single,Confirmed,6,1658.0,5.0,Wallet,10/03/2025,4
+362,Nour,Sherton,Alex,Suite,Confirmed,2,874.0,3.0,card,2025-03-08,4
+399,Sara,Marriott,GIZA,Suite,Pending,4,2006.0,5.0,cash,10-21-2025,5
+343,Mohamed,Sheraton,Giza,Suite,Pending,9,3804.0,2.0,Cash,2025-07-11,2
+437,Nour,Steigenberger,Asyut,Single,Pending,1,4780.0,1.0,Cash,11-03-2025,4
+531,Laila,Sherton,Giza,Double,Pending,9,34218.0,4.0,Wallet,2025-08-20,3
+333,Omar,Marriott,Giza,Suite,Pending,7,2363.0,5.0,Cash,2025-10-16,4
+140,Ali,hilton,Giza,Deluxe,Cancelled,5,1731.0,3.0,cash,28/11/2025,5
+882,Mostafa,FourSeason,Alex,Single,Pending,6,3588.0,4.0,Wallet,2025-06-20,2
+760,Nour,,Giza,Single,Confirmed,7,34218.0,4.0,Card,03-17-2025,4
+313,Sara,FourSeason,Cario,Suite,Cancelled,5,1973.0,1.0,Crad,06/10/2025,5
+925,Hassan,,Giza,Deluxe,Cancelled,9,4559.0,2.0,Crad,2025-12-08,4
+142,Aya,Sherton,Giza,Deluxe,Pending,62,649.0,3.0,card,2025-06-18,2
+199,Nour,Sheraton,Cairo,Deluxe,Cancelled,3,2871.0,,Cash,2025-01-20,3
+175,Aya,,Alex,Deluxe,Pending,1,4579.0,5.0,card,23/10/2025,6
+718,Mahmoud,FourSeason,Alexandria,Deluxe,Confirmed,4,4580.0,1.0,Crad,01-03-2025,1
+949,Mostafa,Sheraton,CAIRO,Double,Confirmed,3,34218.0,4.0,Card,2025-06-08,4
+89,Sara,Sherton,Cario,Deluxe,Cancelled,6,2045.0,2.0,Wallet,05/09/2025,2
+843,Ahmed,FourSeason,Cairo,Single,Cancelled,4,2545.0,3.0,Card,07/06/2025,2
+306,Ahmed,Steigenberger,Mansoura,Double,Confirmed,-2,4204.0,5.0,Card,07-22-2025,1
+102,Mostafa,hilton,,Suite,Confirmed,5,4447.0,3.0,Crad,03-09-2025,1
+311,Mona,Four Seasons,giza,Suite,Cancelled,7,4424.0,1.0,cash,11-11-2025,3
+860,Mariam,Marriot,Mansoura,Deluxe,Pending,10,4439.0,1.0,Crad,14/07/2025,2
+452,Youssef,FourSeason,Mansoura,Double,Pending,4,4587.0,2.0,Card,10/06/2025,6
+97,Mostafa,Steigenberger,giza,Double,Confirmed,8,3330.0,5.0,card,05/01/2025,6
+815,Sara,,GIZA,Deluxe,Pending,8,-1000.0,3.0,Wallet,06-14-2025,6
+793,Ali,FourSeason,Cairo,Double,Pending,7,1109.0,2.0,Card,10/04/2025,2
+31,Laila,Sherton,Alexandria,Suite,Cancelled,62,34218.0,3.0,Card,2025-03-01,6
+159,Ahmed,Four Seasons,Mansoura,Suite,Confirmed,6,2738.0,1.0,Crad,31/08/2025,4
+689,Hassan,Sherton,CAIRO,Deluxe,Pending,1,2154.0,2.0,card,08/06/2025,2
+55,Ahmed,Marriott,giza,Deluxe,Confirmed,8,1988.0,1.0,card,10-16-2025,4
+24,Mariam,HILTON,GIZA,Deluxe,Confirmed,4,34218.0,2.0,,16/05/2025,5
+612,Hassan,Four Seasons,Mansoura,Single,Confirmed,2,1722.0,4.0,wallet,2025-09-17,2
+740,Mohamed,Four Seasons,Alex,Suite,Pending,8,1574.0,3.0,Wallet,2025-08-13,4
+645,Mostafa,HILTON,Alexandria,Single,Confirmed,4,2984.0,4.0,Crad,08-06-2025,1
+634,Aya,hilton, Cairo ,Deluxe,Cancelled,5,1580.0,3.0,CASH,24/10/2025,3
+602,Mahmoud,Hilton,CAIRO,Single,Confirmed,9,4254.0,5.0,CASH,29/01/2025,6
+179,Nour,FourSeason,CAIRO,Double,Confirmed,6,3061.0,2.0,CASH,26/01/2025,4
+4,Ali,hilton,cairo,Suite,Confirmed,8,4892.0,1.0,Wallet,17/02/2025,1
+278,Laila,Four Seasons,CAIRO,Single,Pending,2,508.0,2.0,wallet,17/11/2025,1
+594,Nour,Sheraton,giza,Deluxe,Confirmed,3,4928.0,4.0,,04-13-2025,5
+293,Hassan,FourSeason,Alexandria,Suite,Confirmed,5,1342.0,5.0,cash,2025-07-04,2
+299,Mohamed,hilton,giza,Single,Cancelled,1,3582.0,3.0,cash,2025-01-13,2
+817,Omar,hilton,Mansoura,Single,Confirmed,2,2917.0,4.0,Crad,07-13-2025,2
+874,Aya,HILTON,CAIRO,Single,Cancelled,6,1320.0,1.0,wallet,03/05/2025,6
+232,Mohamed,Sheraton,Asyut,Double,Pending,9,2567.0,3.0,card,2025-02-24,4
+211,Ali,Hilton,CAIRO,Suite,Pending,2,4933.0,1.0,cash,04-22-2025,4
+459,Hassan,Sheraton,Alex,Double,Pending,4,1318.0,3.0,Card,25/07/2025,5
+924,Ali,Four Seasons,Mansoura,Single,Confirmed,7,3949.0,3.0,Cash,2025-12-30,2
+933,Laila,HILTON,Asyut,Suite,Confirmed,3,834.0,1.0,Cash,24/05/2025,6
+320,Nour,Marriot,giza,Suite,Confirmed,9,3423.0,2.0,CASH,03-22-2025,4
+406,Ahmed,Marriot,GIZA,Suite,Confirmed,2,1100.0,1.0,CASH,2025-12-18,3
+64,Nour,hilton,Cairo,Deluxe,Cancelled,3,4494.0,2.0,Crad,11-09-2025,3
+320,Nour,Marriot,giza,Suite,Confirmed,9,3423.0,2.0,CASH,03-22-2025,4
+469,Ali,HILTON,Mansoura,Double,Confirmed,5,4130.0,2.0,CASH,2025-11-13,5
+441,Mahmoud,Sheraton,,Double,Pending,7,3272.0,5.0,Cash,28/04/2025,2
+101,Mona,hilton,GIZA,Double,Confirmed,5,3176.0,4.0,CASH,2025-08-14,2
+337,Nour,Sherton,cairo,Suite,Pending,8,601.0,5.0,Wallet,07-18-2025,1
+451,Laila,Steigenberger,Asyut,Suite,Confirmed,7,3301.0,1.0,CASH,2025-10-02,4
+409,Mahmoud,Steigenberger,Alex,Single,Cancelled,8,3624.0,4.0,Cash,24/02/2025,4
+108,Sara,Four Seasons, Cairo ,Deluxe,Confirmed,6,1313.0,3.0,Crad,01-17-2025,1
+169,Youssef,Marriot,Cairo,Suite,Pending,10,3522.0,4.0,CASH,2025-04-13,5
+40,Mona,Sherton,Giza,Deluxe,Pending,4,2586.0,1.0,Wallet,10/06/2025,1
+199,Nour,Sheraton,Cairo,Deluxe,Cancelled,3,2871.0,,Cash,2025-01-20,3
+238,Laila,Marriott,Cario,Suite,Confirmed,2,4080.0,2.0,cash,03-13-2025,3
+576,Ahmed,FourSeason, Cairo ,Double,Pending,9,2705.0,4.0,Crad,08-06-2025,1
+193,Mariam,Steigenberger,GIZA,Double,Pending,8,3097.0,4.0,Crad,2025-06-02,5
+705,Nour,FourSeason,Mansoura,Double,Confirmed,6,1893.0,5.0,cash,07-25-2025,1
+724,Hassan,Marriot,CAIRO,Deluxe,Cancelled,10,3965.0,1.0,Wallet,2025-09-20,3
+67,Laila,Four Seasons,Mansoura,Suite,Cancelled,9,4849.0,3.0,Wallet,24/04/2025,6
+68,Sara,Marriot,Mansoura,Suite,Cancelled,4,1488.0,2.0,Crad,09/10/2025,1
+921,Ali,HILTON, Cairo ,Double,Confirmed,9,4713.0,2.0,Wallet,2025-07-01,1
+498,Mohamed,HILTON,Cario,Suite,Pending,3,4873.0,5.0,wallet,2025-03-27,3
+214,Mahmoud,Hilton,Mansoura,Deluxe,Pending,9,3974.0,5.0,Wallet,2025-04-25,2
+831,Mostafa,Four Seasons,Alexandria,Double,Cancelled,7,4389.0,2.0,card,05/02/2025,5
+835,Omar,FourSeason,Giza,Deluxe,Pending,1,2463.0,2.0,card,07-16-2025,6
+650,Aya,Marriot,GIZA,Single,Cancelled,9,643.0,,CASH,12/08/2025,5
+351,Mariam,hilton,Mansoura,Suite,Pending,5,2043.0,2.0,Card,02/02/2025,1
+862,Hassan,Steigenberger,giza,Single,Cancelled,1,1519.0,4.0,CASH,11/07/2025,2
+603,Mostafa,Marriott,Cairo,Double,Cancelled,1,4360.0,5.0,Cash,2025-10-24,2
+559,Ali,HILTON,Cairo,Single,Cancelled,7,1966.0,5.0,wallet,2025-12-12,5
+878,Aya,Marriott,GIZA,Deluxe,Cancelled,10,2098.0,2.0,Cash,08/08/2025,2
+788,Khaled,Steigenberger,Alex,Deluxe,Confirmed,9,2087.0,5.0,CASH,2025-07-22,1
+974,Mona,Marriot,Cairo,Single,Cancelled,2,3028.0,1.0,Crad,2025-10-17,3
+746,Mahmoud,Marriott,,Single,Pending,62,1868.0,1.0,Card,11-09-2025,3
+309,Ali,Hilton, Cairo ,Single,Confirmed,10,4048.0,4.0,wallet,17/02/2025,1
+707,Omar,HILTON,Asyut,Double,Cancelled,4,3926.0,2.0,Wallet,11/09/2025,2
+405,Mahmoud,Four Seasons,giza,Deluxe,Confirmed,4,4905.0,4.0,cash,12-10-2025,6
+3,Mahmoud,Hilton,Alexandria,Deluxe,Cancelled,5,1773.0,2.0,Crad,29/10/2025,1
+431,Omar,Four Seasons,CAIRO,Double,Pending,3,4684.0,3.0,CASH,30/08/2025,6
+545,Sara,Sherton,giza,Double,Confirmed,4,2807.0,3.0,cash,24/01/2025,3
+771,Youssef,FourSeason, Cairo ,Single,Pending,10,3124.0,4.0,Cash,2025-05-21,4
+345,Nour,Marriott,giza,Single,Confirmed,6,4504.0,5.0,wallet,08-26-2025,2
+980,Mostafa,Steigenberger,Alexandria,Single,Cancelled,10,3476.0,3.0,cash,2025-06-10,1
+987,Hassan,Sheraton,giza,Double,Cancelled,10,756.0,5.0,Wallet,2025-10-07,1
+785,Ali,hilton,CAIRO,Suite,Cancelled,3,569.0,1.0,wallet,08-16-2025,3
+484,Ali,Four Seasons,giza,Deluxe,Cancelled,1,1871.0,3.0,cash,2025-12-08,4
+916,Sara,Four Seasons,GIZA,Single,Pending,8,1880.0,5.0,Card,10-01-2025,2
+358,Omar,hilton,GIZA,Double,Confirmed,8,3224.0,2.0,Crad,19/10/2025,6
+558,Ali,Steigenberger,Alex,Suite,Pending,8,915.0,2.0,Cash,2025-05-06,4
+586,Nour,HILTON,,Suite,Confirmed,9,4061.0,,card,2025-09-30,4
+722,Omar,Four Seasons,CAIRO,Single,Confirmed,4,1834.0,4.0,Wallet,24/07/2025,3
+965,Nour,hilton,Cairo,Single,Pending,10,1104.0,4.0,CASH,01-14-2025,1
+881,Mariam,Marriot,giza,Single,Pending,3,4878.0,4.0,cash,04-23-2025,6
+219,Mohamed,Marriot,Cairo,Suite,Pending,7,4796.0,3.0,Wallet,14/12/2025,4
+360,Nour,HILTON,CAIRO,Deluxe,Cancelled,1,809.0,5.0,Card,08-11-2025,6
+754,Nour,Four Seasons,Mansoura,Single,Confirmed,9,3240.0,4.0,CASH,06-26-2025,5
+548,Mostafa,hilton, Cairo ,Deluxe,Pending,1,4768.0,3.0,Crad,08-24-2025,5
+248,Hassan,,,Deluxe,Cancelled,5,4522.0,5.0,Card,2025-12-22,3
+768,Mahmoud,FourSeason,giza,Deluxe,Cancelled,4,3739.0,3.0,Cash,2025-06-16,6
+903,Ahmed,Four Seasons,Alexandria,Suite,Confirmed,3,2269.0,5.0,Crad,2025-01-23,3
+307,Mahmoud,Sheraton,Giza,Single,Confirmed,4,1570.0,2.0,Wallet,2025-08-25,3
+107,Laila,Sherton,CAIRO,Double,Cancelled,2,4508.0,5.0,Wallet,07-09-2025,3
+988,Hassan,Four Seasons,Cairo,Double,Confirmed,7,2710.0,3.0,CASH,05/07/2025,1
+56,Hassan,hilton,cairo,Deluxe,Cancelled,7,2566.0,1.0,wallet,2025-06-17,1
+121,Khaled,Sherton,cairo,Single,Cancelled,10,2352.0,4.0,Cash,25/02/2025,-1
+801,Omar,Four Seasons,Alexandria,Single,Confirmed,3,3053.0,5.0,Wallet,14/11/2025,5
+26,Khaled,Sheraton,Giza,Single,Pending,4,3807.0,,Card,2025-09-18,5
+73,Mariam,Marriott,Asyut,Single,Pending,7,2348.0,5.0,Wallet,03-18-2025,4
+210,Mohamed,Marriot,giza,Suite,Pending,1,3743.0,3.0,Cash,2025-10-16,6
+45,Mariam,Four Seasons,Asyut,Double,Confirmed,1,2505.0,4.0,cash,05-01-2025,4
+315,Mariam,,GIZA,Single,Confirmed,10,3681.0,3.0,CASH,2025-12-03,2
+867,Nour,Marriott,Giza,Suite,Confirmed,5,2216.0,4.0,card,06-07-2025,1
+654,Sara,Marriot,CAIRO,Suite,Confirmed,2,2284.0,2.0,,23/09/2025,2
+329,Ahmed,HILTON,Alex,Deluxe,Confirmed,1,3455.0,1.0,Wallet,2025-05-02,1
+926,Mostafa,HILTON,,Single,Confirmed,-2,1533.0,2.0,Crad,09-14-2025,5
+352,Aya,hilton,giza,Double,Pending,1,4574.0,3.0,card,04/11/2025,-1
+957,Sara,FourSeason,Alexandria,Deluxe,Confirmed,5,2851.0,3.0,cash,08-08-2025,3
+636,Omar,Sheraton,GIZA,Double,Confirmed,4,1457.0,1.0,Crad,02/10/2025,5
+715,Ahmed,Four Seasons,Alexandria,Single,Cancelled,5,1839.0,4.0,Wallet,2025-04-07,1
+371,Ahmed,Marriott,Alexandria,Single,Cancelled,6,-1000.0,4.0,cash,16/05/2025,1
+686,Hassan,Steigenberger,giza,Deluxe,Pending,1,4778.0,2.0,Crad,12-05-2025,4
+811,Mahmoud,FourSeason,CAIRO,Single,Confirmed,3,1571.0,2.0,Card,03-29-2025,5
+539,Omar,Sheraton,giza,Suite,Pending,10,1953.0,4.0,Crad,25/02/2025,1
+615,Hassan,,Alex,Suite,Cancelled,4,3168.0,2.0,cash,05-01-2025,-1
+465,Nour,FourSeason,Alex,Deluxe,Confirmed,2,1827.0,,Card,24/11/2025,3
+999,Aya,Steigenberger,CAIRO,Double,Confirmed,8,3621.0,1.0,Card,2025-10-25,4
+363,Mohamed,hilton,CAIRO,Double,Cancelled,8,3442.0,2.0,CASH,09-24-2025,4
+544,Ahmed,Marriott,Cairo,Deluxe,Pending,2,2198.0,5.0,Wallet,2025-05-29,4
+618,Youssef,hilton,Alexandria,Single,Pending,10,988.0,3.0,CASH,03/07/2025,1
+61,Aya,hilton,Giza,Suite,Confirmed,7,4515.0,1.0,Wallet,30/09/2025,3
+842,Ahmed,Sherton,Asyut,Deluxe,Pending,1,4783.0,1.0,Wallet,04-21-2025,6
+812,Sara,hilton,Alex,Deluxe,Pending,4,878.0,5.0,Card,07-13-2025,5
+93,Mostafa,Marriot,Cario,Single,Pending,2,2423.0,3.0,Card,11-17-2025,6
+635,Sara,Steigenberger,Cairo,Double,Cancelled,5,4234.0,2.0,CASH,27/04/2025,6
+382,Sara,hilton,Cairo,Double,Cancelled,6,4375.0,3.0,wallet,10/12/2025,1
+507,Mahmoud,HILTON,Alexandria,Double,Cancelled,2,4398.0,5.0,,10/08/2025,5
+694,Nour,Steigenberger,Alex,Single,Cancelled,9,3569.0,1.0,Crad,21/05/2025,5
+875,Khaled,Sheraton,Cairo,Single,Pending,5,2536.0,3.0,wallet,07-25-2025,5
+854,Youssef,Four Seasons,Cario,Single,Pending,4,2322.0,5.0,Wallet,19/06/2025,5
+973,Ahmed,Steigenberger,Asyut,Double,Pending,1,2468.0,3.0,cash,04-19-2025,5
+632,Mohamed,Hilton,,Deluxe,Pending,9,1581.0,4.0,Crad,2025-03-19,4
+245,Omar,HILTON,Mansoura,Deluxe,Cancelled,8,1130.0,3.0,card,2025-03-16,2
+347,Mahmoud,Four Seasons,Asyut,Double,Pending,4,2704.0,4.0,Cash,03-25-2025,6
+353,Laila,Hilton,Alex,Double,Cancelled,4,4879.0,4.0,Crad,27/07/2025,5
+276,Ahmed,Marriott,Alexandria,Deluxe,Cancelled,1,4004.0,2.0,CASH,17/11/2025,6
+266,Mariam,Hilton,Mansoura,Double,Pending,5,1877.0,4.0,wallet,2025-01-16,5
+308,Aya,Marriott,Alex,Suite,Confirmed,1,1028.0,2.0,wallet,12-18-2025,2
+919,Aya,FourSeason,CAIRO,Double,Cancelled,9,790.0,4.0,wallet,01-02-2025,1
+529,Nour,Hilton,Cario,Deluxe,Pending,1,2055.0,3.0,wallet,09-23-2025,4
+515,Ahmed,Marriot,giza,Single,Confirmed,7,2722.0,3.0,cash,13/11/2025,1
+111,Khaled,Sheraton,Alexandria,Suite,Confirmed,2,711.0,2.0,Cash,02/01/2025,3
+737,Nour,HILTON, Cairo ,Suite,Confirmed,8,3774.0,4.0,wallet,11-19-2025,2
+579,Mohamed,Hilton, Cairo ,Deluxe,Pending,8,3215.0,4.0,Crad,28/01/2025,3
+535,Mahmoud,Marriot,Mansoura,Double,Confirmed,3,34218.0,1.0,card,06-08-2025,1
+696,Khaled,Hilton,GIZA,Double,Cancelled,9,3651.0,3.0,Crad,2025-11-07,6
+534,Ahmed,Sheraton,cairo,Double,Confirmed,3,1965.0,1.0,Wallet,09/10/2025,3
+449,Laila,Marriot,CAIRO,Deluxe,Confirmed,6,4258.0,4.0,Cash,22/10/2025,4
+295,Laila,HILTON,Asyut,Suite,Confirmed,7,3120.0,3.0,cash,10-11-2025,5
+300,Nour,Marriot,Cairo,Double,Pending,5,1262.0,1.0,Card,2025-09-29,5
+825,Laila,Hilton, Cairo ,Suite,Cancelled,4,3933.0,4.0,Wallet,07/03/2025,6
+759,Laila,Four Seasons,Giza,Suite,Pending,10,2077.0,3.0,wallet,07-13-2025,1
+996,Nour,hilton,cairo,Deluxe,Pending,6,1428.0,,wallet,22/08/2025,4
+750,Mostafa,Marriot,Cario,Suite,Confirmed,8,1692.0,1.0,cash,31/07/2025,1
+665,Hassan,FourSeason,GIZA,Suite,Pending,8,2350.0,5.0,Wallet,17/07/2025,3
+571,Khaled,hilton,Giza,Suite,Confirmed,4,4036.0,5.0,Wallet,12-27-2025,6
+291,Hassan,hilton,Cario,Suite,Confirmed,6,1539.0,3.0,cash,2025-01-06,1
+775,Mostafa,hilton,Mansoura,Deluxe,Confirmed,1,2159.0,2.0,Card,14/03/2025,4
+138,Hassan,Marriott,cairo,Single,Pending,3,820.0,2.0,wallet,2025-03-19,4
+410,Youssef,Sheraton,GIZA,Deluxe,Pending,5,1680.0,3.0,Crad,03-22-2025,1
+421,Ahmed,Four Seasons,Alex,Double,Pending,3,4155.0,2.0,CASH,07-06-2025,5
+742,Omar,FourSeason, Cairo ,Single,Cancelled,8,2987.0,2.0,Card,2025-03-30,5
+797,Aya,HILTON,Giza,Single,Pending,1,927.0,,Wallet,06-04-2025,4
+287,Ahmed,Hilton,CAIRO,Suite,Pending,9,3903.0,4.0,Wallet,2025-05-15,1
+592,Aya,Marriott,,Deluxe,Cancelled,7,3149.0,3.0,CASH,31/05/2025,1
+848,Mahmoud,FourSeason, Cairo ,Single,Pending,9,1904.0,3.0,cash,30/07/2025,5
+30,Mariam,FourSeason,giza,Single,Pending,9,2952.0,1.0,CASH,10-06-2025,3
+261,Nour,FourSeason,Giza,Suite,Cancelled,8,34218.0,3.0,cash,07-18-2025,6
+79,Hassan,Marriot,Giza,Single,Cancelled,6,-1000.0,1.0,cash,09-14-2025,2
+216,Ali,FourSeason,Cairo,Deluxe,Pending,1,-1000.0,1.0,Wallet,2025-04-16,4
+789,Laila,Marriott,Alexandria,Suite,Pending,4,,3.0,,2025-10-29,6
+166,Mohamed,HILTON,Cario,Single,Cancelled,5,4155.0,2.0,card,06/04/2025,6
+249,Khaled,HILTON,cairo,Single,Pending,4,4969.0,2.0,Cash,12/07/2025,6
+786,Ahmed,Four Seasons,GIZA,Single,Cancelled,6,2068.0,1.0,card,09/04/2025,6
+522,Sara,Marriott,Cario,Single,Confirmed,6,1692.0,1.0,Crad,2025-10-17,4
+585,Aya,Steigenberger,Giza,Single,Confirmed,8,3766.0,4.0,card,2025-06-26,4
+335,Mahmoud,FourSeason,giza,Double,Confirmed,8,1916.0,2.0,Card,10-20-2025,2
+598,Mostafa,hilton,cairo,Suite,Cancelled,1,1242.0,3.0,Crad,10-18-2025,1
+927,Youssef,Hilton,giza,Suite,Cancelled,10,565.0,4.0,wallet,01-07-2025,3
+66,Mohamed,Four Seasons,GIZA,Deluxe,Pending,8,4171.0,1.0,cash,28/07/2025,3
+366,Hassan,HILTON,Giza,Suite,Cancelled,3,2183.0,1.0,card,01/03/2025,4
+978,Mariam,hilton,Alex,Deluxe,Confirmed,7,2458.0,2.0,cash,09/03/2025,2
+255,Ali,Steigenberger,CAIRO,Single,Confirmed,3,3353.0,3.0,Crad,13/01/2025,4
+709,Laila,HILTON,giza,Double,Pending,62,3967.0,5.0,card,10/03/2025,1
+820,Mohamed,Sherton,giza,Single,Cancelled,4,1306.0,1.0,cash,05-31-2025,3
+222,Khaled,hilton,Giza,Double,Confirmed,5,34218.0,5.0,Cash,10/02/2025,1
+236,Mostafa,Sherton,Alex,Single,Confirmed,6,628.0,2.0,CASH,17/12/2025,6
+495,Mostafa,HILTON,cairo,Single,Pending,5,4833.0,1.0,cash,10-13-2025,3
+523,Hassan,Steigenberger,Alexandria,Double,Confirmed,3,2013.0,1.0,card,30/07/2025,5
+297,Ali,Sherton, Cairo ,Single,Cancelled,4,2888.0,5.0,card,09/06/2025,6
+581,Ahmed,Steigenberger,GIZA,Single,Cancelled,-2,1175.0,2.0,cash,03-28-2025,3
+959,Mahmoud,Marriot,Giza,Single,Pending,7,2781.0,2.0,cash,08-17-2025,3
+250,Youssef,Marriot,Mansoura,Single,Cancelled,8,1640.0,3.0,Card,08-25-2025,3
+600,Hassan,Marriott,giza,Deluxe,Pending,4,1646.0,1.0,Card,19/12/2025,1
+448,Mohamed,Marriott,,Single,Pending,5,,1.0,card,31/03/2025,5
+72,Ahmed,Steigenberger, Cairo ,Single,Confirmed,7,4528.0,1.0,Cash,2025-06-24,2
+95,Sara,HILTON,Alexandria,Double,Pending,62,1975.0,2.0,CASH,31/05/2025,1
+34,Ahmed,,Alex,Double,Cancelled,3,842.0,3.0,Crad,03-18-2025,1
+260,Omar,hilton,cairo,Double,Cancelled,2,2649.0,4.0,Crad,02-22-2025,5
+205,Nour,Sherton,GIZA,Suite,Pending,62,2916.0,3.0,Card,2025-06-07,2
+814,Ali,Sheraton,Cario,Deluxe,Pending,9,3565.0,4.0,wallet,12-06-2025,2
+799,Mahmoud,Hilton, Cairo ,Suite,Pending,4,1384.0,,Cash,11-30-2025,5
+356,Hassan,Marriott, Cairo ,Single,Pending,10,1083.0,4.0,Card,27/10/2025,-1
+78,Ahmed,Sheraton,Mansoura,Suite,Cancelled,2,4339.0,3.0,Wallet,2025-03-14,3
+85,Hassan,Marriott,Cairo,Double,Pending,3,3045.0,5.0,,08-13-2025,5
+334,Mohamed,Marriot,Alex,Double,Cancelled,5,1146.0,4.0,Cash,25/09/2025,5
+83,Mahmoud,HILTON,Cario,Single,Pending,9,4284.0,4.0,Cash,2025-06-15,2
+434,Mostafa,Sherton,Cario,Single,Confirmed,8,1567.0,5.0,Cash,2025-11-04,6
+658,Ali,Hilton, Cairo ,Deluxe,Confirmed,4,1383.0,1.0,Cash,2025-12-20,4
+458,Mona,hilton,cairo,Double,Cancelled,7,2224.0,4.0,Crad,18/05/2025,3
+514,Laila,Hilton,CAIRO,Single,Cancelled,3,992.0,3.0,Card,03-14-2025,6
+614,Ali,Hilton,Cario,Double,Confirmed,1,4473.0,5.0,cash,2025-08-21,1
+479,Ahmed,Four Seasons,Giza,Double,Confirmed,8,2279.0,3.0,Wallet,08-13-2025,3
+324,Mariam,Marriott,GIZA,Single,Confirmed,7,4089.0,4.0,CASH,04/02/2025,4
+6,Nour,Steigenberger, Cairo ,Suite,Confirmed,6,34218.0,2.0,card,2025-04-30,6
+463,Sara,Hilton,CAIRO,Single,Cancelled,10,2129.0,5.0,CASH,13/10/2025,3
+105,Mostafa,Sherton,cairo,Double,Pending,2,4303.0,3.0,Wallet,01-13-2025,1
+98,Mariam,Marriot,Mansoura,Double,Cancelled,8,1373.0,2.0,Wallet,08-06-2025,5
+310,Nour,Sheraton,cairo,Double,Confirmed,5,2792.0,4.0,CASH,07-15-2025,1
+425,Sara,,giza,Single,Pending,5,3582.0,2.0,Wallet,01/12/2025,3
+412,Laila,hilton,Asyut,Deluxe,Pending,9,1666.0,2.0,CASH,04-18-2025,2
+940,Mahmoud,Four Seasons,GIZA,Deluxe,Cancelled,9,4706.0,1.0,CASH,2025-10-17,4
+282,Youssef,Sheraton,CAIRO,Deluxe,Confirmed,2,1323.0,2.0,,06-29-2025,5
+267,Mona,Marriott,Mansoura,Suite,Pending,1,,5.0,,2025-09-19,4
+482,Hassan,Marriott,Cario,Double,Cancelled,7,3056.0,3.0,CASH,2025-01-18,6
+680,Mona,Hilton,cairo,Deluxe,Pending,7,3141.0,5.0,cash,23/12/2025,4
+596,Omar,Hilton,Cairo,Deluxe,Cancelled,3,3201.0,4.0,Cash,10/01/2025,5
+990,Khaled,Hilton,Giza,Deluxe,Cancelled,5,1847.0,2.0,Crad,2025-05-13,4
+930,Aya,Sheraton,Asyut,Single,Confirmed,7,814.0,3.0,Card,10-30-2025,2
+849,Laila,HILTON,,Double,Cancelled,3,3104.0,4.0,cash,06-16-2025,3
+119,Mona,Sherton,Cario,Suite,Pending,2,3865.0,3.0,Wallet,2025-10-12,6
+713,Ahmed,Sheraton, Cairo ,Suite,Pending,6,4023.0,3.0,card,01/03/2025,5
+251,Laila,HILTON,CAIRO,Single,Cancelled,10,4425.0,5.0,Wallet,2025-12-04,5
+669,Hassan,FourSeason,CAIRO,Deluxe,Pending,5,1707.0,,cash,24/07/2025,1
+553,Laila,Sherton,Mansoura,Suite,Confirmed,2,4728.0,2.0,Card,24/06/2025,6
+381,Mohamed,Sherton,Cairo,Single,Pending,10,2995.0,5.0,Card,2025-07-31,6
+10,Laila,Sherton,Cario,Suite,Pending,10,4009.0,5.0,Wallet,2025-03-13,3
+372,Khaled,Sheraton,giza,Double,Cancelled,6,4085.0,5.0,card,2025-01-24,6
+197,Sara,Marriot,Giza,Double,Confirmed,9,1793.0,4.0,wallet,21/02/2025,4
+644,Sara,Steigenberger, Cairo ,Single,Confirmed,8,,4.0,card,26/05/2025,2
+82,Laila,Marriot,Mansoura,Deluxe,Pending,1,4225.0,1.0,Crad,18/06/2025,3
+433,Khaled,Sherton,giza,Deluxe,Confirmed,10,1288.0,2.0,wallet,04-14-2025,5
+528,Mona,FourSeason,Alex,Single,Pending,2,4199.0,4.0,Cash,10/06/2025,2
+757,Ali,Hilton,giza,Single,Cancelled,5,542.0,4.0,Crad,17/09/2025,2
+240,Nour,Sheraton,giza,Deluxe,Confirmed,10,2919.0,2.0,cash,11/10/2025,1
+704,Ahmed,Hilton,Cario,Double,Confirmed,8,-1000.0,3.0,CASH,2025-10-20,1
+212,Nour,Sheraton,Alexandria,Deluxe,Cancelled,7,4174.0,4.0,Wallet,17/01/2025,1
+763,Hassan,Hilton,GIZA,Double,Pending,6,1472.0,5.0,Wallet,19/04/2025,1
+414,Laila,FourSeason, Cairo ,Suite,Cancelled,3,2421.0,1.0,card,2025-02-20,5
+514,Laila,Hilton,CAIRO,Single,Cancelled,3,992.0,3.0,Card,03-14-2025,6
+228,Hassan,Marriot,Alexandria,Suite,Confirmed,3,4977.0,,CASH,11-25-2025,5
+910,Sara,Sherton,Cario,Deluxe,Cancelled,10,1545.0,3.0,Cash,2025-07-19,6
+426,Mahmoud,Marriot,Alex,Single,Pending,3,4103.0,2.0,Card,26/06/2025,1
+845,Nour,Sherton,Giza,Suite,Cancelled,9,2052.0,5.0,Card,2025-03-27,5
+178,Ali,hilton,,Deluxe,Confirmed,5,4183.0,2.0,CASH,09-21-2025,1
+993,Nour,Steigenberger,Cario,Single,Cancelled,3,4180.0,5.0,cash,02-28-2025,1
+450,Ali,HILTON,giza,Double,Pending,4,3086.0,4.0,Crad,01/03/2025,5
+526,Mahmoud,Hilton,Mansoura,Deluxe,Confirmed,4,2175.0,1.0,CASH,17/01/2025,4
+527,Laila,hilton, Cairo ,Double,Cancelled,7,842.0,5.0,Wallet,12/11/2025,6
+537,Ali,FourSeason,Alex,Single,Confirmed,9,2778.0,5.0,Card,29/07/2025,1
+424,Sara,Marriott,GIZA,Suite,Pending,5,-1000.0,5.0,CASH,01-21-2025,4
+8,Mohamed,Four Seasons,giza,Suite,Confirmed,4,762.0,3.0,Wallet,11-24-2025,3
+156,Mahmoud,Marriott,cairo,Double,Pending,2,3223.0,2.0,Cash,09/01/2025,3
+577,Hassan,hilton,Giza,Deluxe,Pending,2,1663.0,5.0,card,01-20-2025,4
+885,Mostafa,Sheraton,Cario,Double,Confirmed,7,575.0,5.0,wallet,07-06-2025,3
+330,Aya,FourSeason, Cairo ,Double,Confirmed,1,2195.0,2.0,card,05-31-2025,1
+532,Omar,,Alex,Double,Cancelled,2,2548.0,3.0,CASH,2025-08-19,6
+823,Laila,Four Seasons, Cairo ,Double,Pending,10,4339.0,4.0,Crad,2025-04-27,1
+826,Sara,FourSeason,Cairo,Single,Confirmed,3,3205.0,5.0,Wallet,03/10/2025,4
+604,Omar,Hilton,Alexandria,Single,Cancelled,2,4237.0,5.0,CASH,12-26-2025,5
+829,Mariam,Four Seasons,Asyut,Suite,Pending,9,1073.0,4.0,Cash,05/02/2025,3
+616,Youssef,HILTON,Asyut,Deluxe,Confirmed,2,4358.0,5.0,wallet,2025-04-27,1
+992,Mona,Sheraton,cairo,Suite,Confirmed,3,4257.0,2.0,wallet,12-08-2025,3
+605,Ali,Marriot,Alex,Double,Confirmed,4,3991.0,3.0,Wallet,2025-02-02,3
+478,Omar,Hilton,Cario,Single,Confirmed,2,2811.0,3.0,CASH,2025-06-14,6
+809,Khaled,Sherton,Asyut,Double,Confirmed,1,1942.0,3.0,cash,31/03/2025,1
+621,Khaled,Four Seasons,Asyut,Suite,Cancelled,10,34218.0,5.0,CASH,08-08-2025,5
+753,Mona,Sheraton,GIZA,Deluxe,Cancelled,4,4959.0,5.0,wallet,05-24-2025,6
+905,Nour,Sheraton,Cario,Double,Confirmed,5,2078.0,3.0,CASH,05-11-2025,4
+164,Sara,hilton,CAIRO,Single,Pending,3,4185.0,3.0,Crad,05-01-2025,4
+229,Mohamed,Hilton,Giza,Single,Confirmed,7,1626.0,2.0,cash,2025-11-25,6
+865,Youssef,FourSeason,Alex,Double,Confirmed,2,1256.0,4.0,,17/03/2025,6
+979,Hassan,Marriott,Cairo,Double,Cancelled,9,1214.0,4.0,cash,10-18-2025,4
+213,Khaled,Sherton,Alexandria,Suite,Confirmed,3,-1000.0,4.0,CASH,12-16-2025,6
+80,Mona,Hilton,giza,Suite,Pending,1,1935.0,4.0,,12-12-2025,3
+149,Ali,Four Seasons, Cairo ,Suite,Confirmed,7,936.0,4.0,Crad,17/03/2025,2
+303,Hassan,Steigenberger,Asyut,Single,Confirmed,3,1392.0,2.0,cash,17/06/2025,2
+389,Mostafa,Sherton,Mansoura,Suite,Pending,9,2280.0,2.0,Card,11-05-2025,5
+519,Mariam,Four Seasons,Alexandria,Suite,Cancelled,3,1219.0,4.0,Card,01-16-2025,4
+542,Aya,Sherton,Giza,Deluxe,Pending,10,2852.0,4.0,Crad,10-20-2025,3
+890,Mariam,Steigenberger,GIZA,Double,Pending,9,3725.0,1.0,CASH,09-28-2025,3
+44,Aya,Four Seasons,Cario,Deluxe,Pending,3,1194.0,3.0,Crad,15/08/2025,1
+391,Mohamed,Marriot,Alex,Deluxe,Pending,9,2842.0,4.0,Cash,01/03/2025,5
+134,Mahmoud,Marriott,Alexandria,Deluxe,Cancelled,10,4177.0,,Crad,2025-11-05,6
+716,Hassan,hilton,GIZA,Deluxe,Cancelled,8,1421.0,2.0,cash,2025-09-11,3
+312,Nour,Four Seasons,giza,Double,Pending,9,659.0,4.0,Crad,2025-07-16,4
+491,Youssef,hilton,GIZA,Single,Pending,9,3674.0,2.0,wallet,07-06-2025,5
+1000,Mahmoud,Marriot,CAIRO,Deluxe,Confirmed,6,2334.0,5.0,card,05/03/2025,-1
+697,Khaled,Four Seasons, Cairo ,Deluxe,Confirmed,7,2593.0,3.0,cash,03-04-2025,2
+837,Nour,,Alexandria,Suite,Confirmed,9,865.0,4.0,Cash,16/09/2025,1
+1,Ahmed,Steigenberger,Asyut,Double,Confirmed,2,4967.0,1.0,Wallet,2025-11-24,1
+494,Mona,Marriott,Cairo,Double,Pending,62,1155.0,4.0,Cash,2025-07-07,3
+383,Youssef,Hilton,cairo,Suite,Pending,5,4986.0,5.0,Crad,02-19-2025,6
+317,Omar,Marriot,Cairo,Single,Confirmed,4,2292.0,1.0,wallet,05/10/2025,1
+766,Ali,Sherton,cairo,Single,Confirmed,7,4441.0,5.0,card,2025-09-08,5
+584,Mostafa,Sheraton, Cairo ,Deluxe,Cancelled,4,4105.0,2.0,Card,03-16-2025,5
+866,Mohamed,Four Seasons,CAIRO,Double,Cancelled,5,2975.0,5.0,Wallet,2025-10-28,5
+568,Ali,Four Seasons,Alexandria,Single,Confirmed,3,4210.0,5.0,card,2025-12-05,4
+991,Mohamed,Sheraton,GIZA,Deluxe,Cancelled,10,3687.0,1.0,Card,04/09/2025,1
+429,Mona,Sheraton,Alexandria,Single,Pending,3,958.0,2.0,card,03-07-2025,2
+173,Aya,Sherton,Mansoura,Double,Pending,5,4870.0,1.0,CASH,2025-05-09,5
+126,Mahmoud,Sherton,Giza,Suite,Cancelled,2,2820.0,5.0,,2025-05-20,5
+454,Hassan,FourSeason,Cairo,Single,Cancelled,6,3083.0,4.0,card,12-13-2025,4
+483,Mostafa,Sherton,Cario,Single,Cancelled,8,2947.0,2.0,Crad,01-22-2025,1
+589,Sara,Sherton,Cairo,Single,Confirmed,1,3868.0,1.0,cash,2025-12-20,6
+137,Nour,Marriot,Alex,Single,Cancelled,10,2042.0,3.0,wallet,11-01-2025,5
+91,Khaled,Marriott, Cairo ,Single,Pending,8,625.0,2.0,Wallet,30/10/2025,6
+997,Mohamed,FourSeason,,Deluxe,Cancelled,5,4083.0,3.0,cash,2025-07-11,1
+182,Mostafa,Steigenberger,GIZA,Suite,Cancelled,6,870.0,4.0,Cash,2025-08-09,5
+364,Youssef,Sheraton,Asyut,Single,Pending,9,1884.0,1.0,Crad,2025-01-10,6
+275,Sara,Steigenberger,cairo,Double,Pending,62,3315.0,1.0,Cash,11/09/2025,1
+950,Ali,Sherton,Alexandria,Single,Pending,2,3595.0,4.0,,27/11/2025,1
+70,Youssef,hilton,Alexandria,Suite,Confirmed,9,1536.0,3.0,Cash,10/04/2025,1
+292,Mariam,Sherton,Giza,Suite,Pending,10,1131.0,4.0,wallet,21/06/2025,5
+132,Khaled,Steigenberger,,Suite,Confirmed,6,1877.0,1.0,cash,10/02/2025,5
+301,Mostafa,hilton, Cairo ,Single,Pending,2,4640.0,2.0,Wallet,07-31-2025,1
+508,Ali,HILTON,Cario,Deluxe,Pending,3,1604.0,4.0,Card,24/07/2025,4
+327,Mostafa,Marriott,cairo,Deluxe,Pending,1,4033.0,2.0,Wallet,02-08-2025,2
+145,Mahmoud,Sheraton,GIZA,Deluxe,Confirmed,7,3484.0,2.0,wallet,12-21-2025,5
+486,Ali,FourSeason,cairo,Single,Confirmed,6,1760.0,5.0,cash,22/03/2025,2
+844,Nour,Hilton,Cairo,Suite,Confirmed,2,2306.0,1.0,CASH,2025-02-16,6
+850,Mostafa,FourSeason, Cairo ,Deluxe,Pending,4,4624.0,5.0,Cash,01-10-2025,2
+136,Mariam,Marriot, Cairo ,Single,Confirmed,6,2851.0,1.0,cash,2025-09-17,5
+468,Ali,Marriot,Cario,Single,Confirmed,7,4792.0,1.0,cash,2025-02-22,3
+165,Omar,Sherton,cairo,Deluxe,Cancelled,-2,2544.0,1.0,Cash,02-09-2025,6
+29,Mohamed,Steigenberger,Alexandria,Suite,Confirmed,4,,3.0,CASH,2025-10-03,4
+599,Aya,Four Seasons,Alexandria,Single,Cancelled,4,2948.0,4.0,cash,24/08/2025,6
+194,Ali,FourSeason,giza,Deluxe,Cancelled,6,1699.0,3.0,Cash,21/05/2025,3
+446,Mona,Four Seasons,Cario,Single,Pending,2,1238.0,5.0,card,22/07/2025,6
+679,Ahmed,Sherton,cairo,Single,Cancelled,7,4716.0,4.0,card,2025-06-22,1
+585,Aya,Steigenberger,Giza,Single,Confirmed,8,3766.0,4.0,card,2025-06-26,4
+170,Mariam,HILTON,GIZA,Deluxe,Pending,7,3854.0,5.0,cash,2025-02-14,2
+536,Khaled,Marriot,Cario,Single,Pending,8,2448.0,2.0,wallet,23/08/2025,4
+141,Mostafa,hilton,Mansoura,Deluxe,Confirmed,10,1194.0,3.0,Wallet,2025-12-06,6
+174,Omar,FourSeason,GIZA,Suite,Pending,1,732.0,1.0,Cash,2025-10-25,6
+7,Ali,FourSeason,giza,Double,Pending,4,1838.0,4.0,Wallet,12-16-2025,3
+683,Ali,FourSeason,Giza,Suite,Cancelled,2,4850.0,4.0,Wallet,11-16-2025,2
+530,Hassan,Sheraton,,Suite,Pending,1,4735.0,2.0,wallet,05/06/2025,6
+693,Laila,HILTON,GIZA,Double,Cancelled,4,1681.0,1.0,CASH,06-18-2025,2
+74,Khaled,FourSeason,CAIRO,Suite,Pending,10,993.0,5.0,cash,15/08/2025,2
+899,Khaled,FourSeason,GIZA,Double,Confirmed,9,4163.0,3.0,cash,2025-03-02,1
+281,Mahmoud,Sheraton,giza,Double,Confirmed,62,569.0,5.0,CASH,12/03/2025,4
+239,Mona,HILTON,cairo,Single,Pending,5,4190.0,4.0,Card,11-06-2025,3
+146,Mahmoud,Marriot,Asyut,Double,Cancelled,8,2089.0,3.0,,05-26-2025,4
+906,Mahmoud,HILTON,CAIRO,Single,Pending,4,1135.0,3.0,cash,20/03/2025,5
+235,Mona,Marriott,Cario,Single,Confirmed,4,4395.0,3.0,Cash,27/11/2025,1
+221,Nour,Sherton,Cario,Double,Cancelled,4,2588.0,2.0,Crad,15/10/2025,6
+215,Sara,Sheraton,Mansoura,Double,Pending,2,763.0,4.0,Cash,07/05/2025,2
+963,Mohamed,Marriot,Alexandria,Single,Confirmed,62,3456.0,2.0,card,09/01/2025,4
+133,Mostafa,hilton,cairo,Double,Confirmed,2,1699.0,3.0,Card,2025-09-19,2
+902,Laila,hilton,Cario,Suite,Pending,9,4682.0,2.0,cash,23/10/2025,6
+617,Youssef,FourSeason, Cairo ,Double,Cancelled,6,1617.0,4.0,Card,2025-08-12,6
+846,Ali,Four Seasons,Asyut,Single,Cancelled,6,1922.0,1.0,Wallet,22/07/2025,6
+423,Youssef,Hilton,giza,Double,Pending,6,3679.0,4.0,wallet,16/05/2025,1
+186,Omar,hilton,Alex,Suite,Confirmed,7,2951.0,5.0,Crad,11-07-2025,5
+42,Nour,hilton,CAIRO,Suite,Pending,3,2071.0,4.0,Wallet,06-08-2025,6
+651,Sara,Marriot,GIZA,Double,Cancelled,3,933.0,3.0,Crad,2025-01-30,4
+109,Youssef,Marriott, Cairo ,Single,Pending,4,674.0,1.0,Crad,23/07/2025,2
+717,Khaled,Steigenberger,Alexandria,Double,Pending,9,2734.0,5.0,Card,2025-02-17,5
+57,Sara,Four Seasons,giza,Single,Pending,1,754.0,2.0,Card,2025-10-04,1
+708,Mariam,Four Seasons,Alex,Deluxe,Confirmed,6,4253.0,1.0,Cash,15/01/2025,4
+661,Ali,FourSeason,Cairo,Double,Pending,4,2808.0,2.0,Cash,2025-10-19,6
+994,Youssef,HILTON,GIZA,Double,Pending,7,2270.0,3.0,Card,04-22-2025,2
+914,Omar,FourSeason,Cairo,Single,Pending,5,4537.0,1.0,Wallet,2025-05-03,6
+436,Mahmoud,FourSeason,Giza,Deluxe,Confirmed,5,4408.0,2.0,cash,06-29-2025,3
+25,Laila,hilton,Cairo,Single,Pending,8,4619.0,5.0,CASH,2025-10-05,1
+480,Hassan,Hilton,cairo,Single,Confirmed,1,2683.0,4.0,cash,13/09/2025,5
+583,Mahmoud,Sheraton,Mansoura,Double,Cancelled,3,4820.0,1.0,Crad,17/08/2025,1
+627,Sara,Marriot,Alex,Single,Cancelled,6,1935.0,5.0,cash,26/02/2025,5
+671,Nour,FourSeason,giza,Suite,Confirmed,5,1289.0,1.0,wallet,2025-01-14,4
+892,Mahmoud,Four Seasons,GIZA,Single,Cancelled,10,1335.0,2.0,Wallet,2025-04-18,4
+984,Nour,Sheraton,Alex,Deluxe,Confirmed,4,3680.0,4.0,cash,23/02/2025,3
+339,Aya,Marriot,Alex,Deluxe,Confirmed,3,2756.0,4.0,CASH,16/05/2025,5
+52,Nour,FourSeason,GIZA,Single,Pending,7,4407.0,1.0,Crad,16/04/2025,3
+384,Mostafa,, Cairo ,Double,Pending,7,1376.0,3.0,Card,2025-02-24,2
+550,Mohamed,Sheraton,Alex,Deluxe,Confirmed,10,1457.0,3.0,Crad,07-12-2025,6
+939,Nour,Sherton,Cario,Single,Confirmed,10,,2.0,card,04/02/2025,1
+674,Mostafa,Sheraton, Cairo ,Deluxe,Confirmed,5,3687.0,4.0,cash,04/12/2025,5
+982,Nour,HILTON,Alex,Double,Cancelled,6,4698.0,5.0,Crad,06/07/2025,3
+265,Aya,Marriot,CAIRO,Deluxe,Cancelled,8,4503.0,2.0,cash,10-15-2025,5
+573,Khaled,hilton,CAIRO,Double,Cancelled,3,1600.0,1.0,cash,12/10/2025,6
+756,Youssef,Steigenberger,GIZA,Deluxe,Pending,2,991.0,3.0,card,31/10/2025,6
+951,Mostafa,Hilton,Alexandria,Double,Confirmed,5,1668.0,5.0,Cash,01-07-2025,1
+445,Ahmed,hilton,Asyut,Single,Confirmed,2,2760.0,4.0,Crad,03-28-2025,6
+396,Mona,Four Seasons,GIZA,Double,Cancelled,8,1953.0,1.0,CASH,10-07-2025,2
+552,Mahmoud,Hilton,Asyut,Single,Cancelled,9,704.0,4.0,CASH,27/02/2025,2
+177,Sara,FourSeason,Alexandria,Suite,Pending,6,3329.0,4.0,CASH,2025-08-26,3
+19,Youssef,Steigenberger,giza,Deluxe,Confirmed,9,1583.0,5.0,wallet,02-06-2025,2
+761,Aya,Sherton,CAIRO,Deluxe,Cancelled,10,4586.0,,wallet,09/02/2025,6
+533,Ali,Marriot,giza,Suite,Confirmed,9,3646.0,5.0,CASH,2025-03-05,4
+606,Mona,Sherton,Alexandria,Suite,Confirmed,1,1920.0,3.0,cash,03-03-2025,1
+619,Nour,Sheraton,cairo,Double,Cancelled,10,1784.0,5.0,CASH,27/08/2025,5
+368,Hassan,Four Seasons,Alex,Double,Cancelled,9,2152.0,3.0,Wallet,2025-02-28,3
+84,Mona,Marriot,giza,Deluxe,Confirmed,4,2687.0,5.0,CASH,23/09/2025,3
+62,Laila,Sheraton,CAIRO,Double,Pending,9,2712.0,5.0,wallet,22/11/2025,4
+500,Mariam,hilton, Cairo ,Deluxe,Cancelled,1,783.0,3.0,Cash,10-09-2025,5
+273,Mahmoud,Marriott,CAIRO,Suite,Pending,6,4224.0,4.0,Crad,02-08-2025,5
+286,Sara,Sherton,giza,Double,Cancelled,2,636.0,5.0,cash,19/10/2025,1
+361,Mostafa,hilton,Cario,Double,Confirmed,1,2538.0,2.0,Crad,2025-07-11,3
+355,Ali,Four Seasons,cairo,Double,Pending,5,3944.0,3.0,Crad,06-21-2025,3
+939,Nour,Sherton,Cario,Single,Confirmed,10,,2.0,card,04/02/2025,1
+279,Youssef,Sherton,giza,Deluxe,Confirmed,1,3314.0,1.0,Wallet,03-09-2025,6
+13,Omar,Marriot,Cairo,Suite,Pending,3,4658.0,1.0,card,31/05/2025,6
+183,Sara,Sherton,Mansoura,Single,Cancelled,-2,4189.0,5.0,card,2025-10-15,5
+369,Mohamed,Marriot,Asyut,Deluxe,Cancelled,4,522.0,1.0,cash,2025-03-24,1
+637,Mariam,hilton,Alexandria,Double,Pending,1,3096.0,3.0,CASH,06/03/2025,3
+656,Mariam,hilton,Alexandria,Deluxe,Pending,9,3302.0,2.0,card,03/09/2025,1
+224,Mahmoud,Marriot,Asyut,Double,Cancelled,4,3134.0,3.0,Wallet,03-02-2025,4
+741,Laila,hilton, Cairo ,Double,Pending,4,2813.0,1.0,wallet,12-11-2025,2
+744,Youssef,Marriott,Cario,Double,Cancelled,5,3287.0,,Cash,02-28-2025,5
+721,Youssef,Hilton,giza,Suite,Cancelled,1,1079.0,5.0,Wallet,2025-10-19,1
+582,Mona,Steigenberger,Mansoura,Suite,Confirmed,2,1930.0,5.0,CASH,2025-05-10,6
+487,Sara,Sherton,giza,Suite,Cancelled,4,674.0,4.0,Crad,2025-09-07,6
+543,Mona,hilton,Alexandria,Deluxe,Pending,8,4534.0,2.0,Card,09-27-2025,6
+466,Mariam,Steigenberger,Alex,Deluxe,Cancelled,8,3475.0,5.0,wallet,06-12-2025,4
+622,Ahmed,Hilton, Cairo ,Single,Cancelled,-2,3730.0,4.0,cash,03/01/2025,4
+496,Mohamed,Marriott,Giza,Double,Pending,7,2052.0,2.0,Card,2025-02-09,-1
+821,Youssef,hilton,,Suite,Cancelled,5,,2.0,CASH,01-20-2025,6
+668,Youssef,FourSeason,CAIRO,Single,Confirmed,7,4588.0,3.0,card,12/04/2025,6
+457,Nour,FourSeason,Giza,Suite,Cancelled,10,2627.0,2.0,card,2025-12-12,2
+394,Nour,Four Seasons,Cario,Suite,Pending,1,3625.0,4.0,Wallet,11-28-2025,6
+676,Mona,HILTON,Alex,Suite,Cancelled,-2,1003.0,1.0,,15/05/2025,2
+714,Sara,HILTON,Alexandria,Suite,Pending,8,1739.0,5.0,wallet,05-16-2025,1
+376,Hassan,Hilton,Giza,Suite,Pending,6,601.0,5.0,Card,27/02/2025,6
+413,Youssef,Marriott,,Single,Pending,8,1099.0,3.0,cash,12/11/2025,3
+75,Mariam,Marriott,Alexandria,Double,Confirmed,9,1114.0,2.0,Cash,2025-11-17,4
+935,Ali,Hilton,giza,Double,Cancelled,6,-1000.0,5.0,Crad,2025-06-05,2
+501,Ahmed,Steigenberger,Asyut,Double,Cancelled,1,2760.0,5.0,CASH,11/03/2025,1
+597,Hassan,HILTON,CAIRO,Single,Pending,4,527.0,4.0,wallet,29/12/2025,1
+115,Ali,Marriott,cairo,Double,Confirmed,3,2752.0,5.0,Crad,31/12/2025,4
+418,Youssef,Steigenberger,GIZA,Single,Pending,2,652.0,5.0,Cash,03-13-2025,5
+90,Sara,Marriot,GIZA,Deluxe,Cancelled,3,4557.0,1.0,CASH,2025-07-30,5
+977,Youssef,Four Seasons,giza,Double,Pending,62,4609.0,5.0,Crad,02-17-2025,4
+920,Mona,Marriot,cairo,Suite,Cancelled,2,542.0,,CASH,2025-07-02,4
+847,Nour,Four Seasons, Cairo ,Double,Confirmed,5,3522.0,1.0,cash,2025-06-11,2
+732,Aya,Marriot, Cairo ,Deluxe,Pending,10,4487.0,3.0,Crad,2025-01-07,6
+12,Hassan,Sherton,Mansoura,Single,Pending,2,,3.0,Crad,07-15-2025,1
+397,Nour,Hilton,CAIRO,Suite,Pending,5,1565.0,2.0,card,2025-09-21,1
+569,Hassan,Four Seasons,Asyut,Suite,Cancelled,10,2994.0,4.0,Crad,11-12-2025,1
+43,Mona,Steigenberger,CAIRO,Single,Cancelled,5,2221.0,4.0,Crad,03-31-2025,4
+168,Mohamed,Steigenberger,Mansoura,Double,Pending,3,3461.0,5.0,Card,02-03-2025,1
+417,Hassan,Marriot,cairo,Suite,Cancelled,9,1391.0,2.0,cash,19/06/2025,3
+804,Youssef,Four Seasons,Giza,Suite,Confirmed,8,,5.0,Crad,2025-06-26,5
+427,Mariam,Four Seasons,Alexandria,Double,Confirmed,6,1469.0,2.0,Wallet,09-21-2025,3
+936,Youssef,FourSeason,CAIRO,Single,Confirmed,3,1485.0,1.0,Card,29/11/2025,2
+550,Mohamed,Sheraton,Alex,Deluxe,Confirmed,10,1457.0,3.0,Crad,07-12-2025,6
+729,Ahmed,Marriott,GIZA,Deluxe,Confirmed,3,3719.0,1.0,cash,02-11-2025,4
+653,Khaled,Steigenberger,Mansoura,Suite,Confirmed,9,3380.0,2.0,Cash,15/06/2025,2
+258,Mohamed,HILTON, Cairo ,Double,Cancelled,3,2026.0,4.0,Wallet,23/03/2025,1
+336,Nour,Marriott,giza,Deluxe,Confirmed,62,2612.0,3.0,cash,2025-03-06,1
+16,Omar,,Cario,Double,Cancelled,9,3966.0,2.0,Card,2025-09-30,6
+685,Mohamed,Marriot,giza,Double,Confirmed,9,2028.0,5.0,wallet,05-09-2025,2
+325,Sara,Sherton,CAIRO,Single,Cancelled,10,2347.0,2.0,wallet,10/09/2025,1
+347,Mahmoud,Four Seasons,Asyut,Double,Pending,4,2704.0,4.0,Cash,03-25-2025,6
+223,Laila,Sherton,Asyut,Deluxe,Confirmed,6,2983.0,1.0,Card,04-07-2025,2
+180,Hassan,Steigenberger, Cairo ,Single,Confirmed,7,4640.0,4.0,Card,21/09/2025,2
+100,Mahmoud,hilton,Asyut,Double,Pending,5,1620.0,1.0,Cash,04-28-2025,3
+522,Sara,Marriott,Cario,Single,Confirmed,6,1692.0,1.0,Crad,2025-10-17,4
+23,Nour,Marriot, Cairo ,Double,Cancelled,1,-1000.0,4.0,Cash,2025-05-02,4
+357,Nour,Sherton,Mansoura,Deluxe,Confirmed,3,1625.0,2.0,Crad,03-03-2025,4
+751,Nour,Sheraton,CAIRO,Single,Cancelled,1,1736.0,5.0,Cash,23/06/2025,6
+915,Omar,Marriot, Cairo ,Single,Cancelled,1,2057.0,1.0,Wallet,09-18-2025,6
+528,Mona,FourSeason,Alex,Single,Pending,2,4199.0,4.0,Cash,10/06/2025,2
+341,Khaled,Steigenberger,Mansoura,Suite,Cancelled,2,2367.0,2.0,card,11/01/2025,6
+432,Mostafa,Marriot,Alex,Single,Confirmed,7,3657.0,2.0,cash,18/12/2025,1
+588,Mahmoud,Marriott,Mansoura,Deluxe,Cancelled,4,2096.0,5.0,Crad,19/05/2025,6
+886,Khaled,Four Seasons, Cairo ,Deluxe,Confirmed,10,2821.0,2.0,Cash,16/03/2025,5
+204,Mona,FourSeason,Cairo,Suite,Pending,6,2435.0,1.0,cash,18/06/2025,4
+781,Ali,Steigenberger,Giza,Deluxe,Pending,2,,5.0,card,10-01-2025,4
+94,Ali,Marriott, Cairo ,Double,Pending,5,737.0,1.0,Crad,16/02/2025,1
+595,Mostafa,Marriot,GIZA,Suite,Confirmed,1,1097.0,1.0,card,2025-11-26,4
+69,Omar,Four Seasons,Asyut,Deluxe,Cancelled,10,4797.0,5.0,card,10-02-2025,1
+663,Nour,Four Seasons,Cario,Double,Cancelled,2,3074.0,1.0,wallet,01/07/2025,1
+285,Youssef,Marriot,giza,Single,Pending,1,3458.0,3.0,CASH,2025-07-17,4
+853,Mariam,hilton,giza,Single,Pending,7,2863.0,1.0,Card,2025-06-18,6
+435,Mohamed,HILTON,cairo,Single,Pending,9,4014.0,2.0,wallet,29/11/2025,4
+154,Nour,Hilton,Alex,Suite,Confirmed,10,3912.0,2.0,cash,15/03/2025,5
+76,Mona,Marriot,Mansoura,Single,Confirmed,5,-1000.0,4.0,cash,08-19-2025,6
+778,Mohamed,Four Seasons,Alexandria,Suite,Pending,3,2508.0,5.0,Wallet,02-12-2025,5
+447,Sara,hilton,Mansoura,Double,Pending,4,4225.0,4.0,Cash,10-14-2025,3
+189,Laila,FourSeason,CAIRO,Double,Pending,4,758.0,5.0,cash,09-26-2025,2
+272,Omar,hilton,Asyut,Deluxe,Cancelled,3,2701.0,4.0,Wallet,2025-03-09,4
+237,Mariam,Sheraton,,Double,Pending,7,4928.0,3.0,Wallet,2025-07-23,6
+488,Mostafa,Hilton, Cairo ,Deluxe,Pending,5,4946.0,4.0,Card,10/03/2025,5
+560,Sara,Four Seasons,GIZA,Single,Cancelled,10,1579.0,1.0,wallet,02/07/2025,-1
+118,Omar,Marriot,Giza,Single,Confirmed,2,34218.0,1.0,Crad,11/05/2025,2
+868,Ahmed,Marriott,Giza,Deluxe,Pending,7,2862.0,4.0,CASH,28/03/2025,2
+513,Sara,Four Seasons,GIZA,Double,Confirmed,9,4786.0,3.0,wallet,2025-08-30,5
+590,Youssef,Steigenberger,Mansoura,Double,Confirmed,1,1253.0,1.0,Card,17/08/2025,5
+631,Nour,Sheraton,Mansoura,Single,Confirmed,3,2760.0,1.0,CASH,2025-02-14,4
+127,Ahmed,Four Seasons,CAIRO,Single,Confirmed,4,2969.0,2.0,CASH,08/12/2025,3
+117,Khaled,Marriot,CAIRO,Deluxe,Pending,2,3060.0,4.0,Crad,31/07/2025,6
+474,Mahmoud,Steigenberger,Alex,Double,Confirmed,9,3560.0,2.0,Wallet,05/01/2025,5
+738,Mohamed,Hilton,CAIRO,Suite,Pending,2,2694.0,4.0,wallet,2026-01-01,1
+58,Youssef,Sheraton, Cairo ,Single,Pending,4,4309.0,3.0,Crad,2025-11-15,2
+719,Aya,Marriott,CAIRO,Suite,Pending,2,3150.0,2.0,Cash,05-26-2025,1
+967,Mohamed,Steigenberger, Cairo ,Deluxe,Pending,6,4137.0,1.0,card,03-13-2025,1
+370,Hassan,Sheraton,Giza,Single,Pending,2,2596.0,2.0,wallet,10-21-2025,3
+269,Mahmoud,FourSeason,GIZA,Suite,Pending,10,4007.0,2.0,,2025-05-02,2
+47,Omar,Sherton, Cairo ,Single,Pending,4,1494.0,4.0,CASH,2025-08-06,4
+350,Nour,FourSeason,Giza,Single,Pending,6,2815.0,3.0,cash,09-24-2025,4
+196,Omar,Marriott,Alex,Double,Confirmed,1,4850.0,2.0,Card,23/12/2025,1
+103,Omar,Four Seasons,giza,Deluxe,Pending,6,1239.0,4.0,Cash,2025-08-28,3
+887,Mohamed,Marriott,Mansoura,Deluxe,Pending,4,4555.0,3.0,Wallet,13/06/2025,1
+790,Aya,Sherton,Alex,Suite,Pending,9,4218.0,1.0,Wallet,01-12-2025,6
+784,Omar,HILTON,Cario,Deluxe,Cancelled,9,1164.0,1.0,Cash,01-05-2025,6
+264,Omar,hilton, Cairo ,Single,Cancelled,1,4469.0,2.0,Card,2025-05-28,4
+444,Hassan,Hilton,Asyut,Suite,Confirmed,1,4682.0,5.0,Card,24/11/2025,5
+946,Mariam,Hilton,Cario,Single,Pending,7,2608.0,5.0,Card,2025-05-24,4
+305,Mahmoud,Steigenberger,GIZA,Single,Confirmed,6,1715.0,,Card,2025-02-16,3
+342,Mariam,HILTON,Alex,Single,Confirmed,8,2231.0,4.0,wallet,15/08/2025,5
+639,Laila,Sherton,Cario,Suite,Pending,5,4382.0,3.0,CASH,2025-03-21,5
+314,Mostafa,Steigenberger,Cairo,Deluxe,Pending,6,2406.0,2.0,cash,2025-04-23,2
+150,Sara,Four Seasons,Cairo,Suite,Confirmed,6,1696.0,2.0,Cash,2025-07-17,3
+125,Aya,Marriott,Mansoura,Deluxe,Pending,7,34218.0,5.0,wallet,2025-11-13,4
+834,Laila,Steigenberger,CAIRO,Double,Cancelled,4,1971.0,5.0,Wallet,22/08/2025,4
+873,Mostafa,Marriot, Cairo ,Suite,Pending,7,3257.0,3.0,Crad,24/09/2025,3
+51,Laila,Four Seasons,Giza,Deluxe,Cancelled,6,4945.0,4.0,Wallet,2025-12-22,1
+354,Khaled,Sherton,Alexandria,Suite,Confirmed,8,1548.0,3.0,CASH,2025-06-03,6
+985,Aya,Sherton, Cairo ,Single,Confirmed,3,1387.0,4.0,Wallet,27/08/2025,2
+143,Mahmoud,Marriot,Asyut,Double,Confirmed,3,1132.0,3.0,cash,20/04/2025,5
+471,Omar,FourSeason,Alex,Deluxe,Pending,10,4063.0,5.0,,12-24-2025,3
+400,Mohamed,Sherton,,Single,Cancelled,4,2247.0,3.0,Crad,23/03/2025,3
+666,Khaled,Marriott, Cairo ,Suite,Confirmed,1,4527.0,1.0,Wallet,2025-08-08,4
+321,Laila,Steigenberger,Alexandria,Double,Pending,1,3707.0,5.0,Cash,06-07-2025,2
+20,Youssef,Marriott,Giza,Deluxe,Cancelled,7,3867.0,4.0,Cash,31/08/2025,6
+859,Mahmoud,,CAIRO,Single,Cancelled,10,-1000.0,2.0,CASH,2025-09-04,3
+838,Aya,Marriot,CAIRO,Suite,Pending,7,2092.0,4.0,Cash,11-24-2025,1
+877,Mahmoud,hilton,giza,Deluxe,Confirmed,10,4469.0,4.0,cash,2025-07-04,3
+408,Ali,Sherton,Cairo,Single,Pending,10,872.0,1.0,Crad,07-19-2025,5
+538,Ahmed,hilton,Cairo,Double,Confirmed,10,2944.0,3.0,cash,2025-04-05,1
+661,Ali,FourSeason,Cairo,Double,Pending,4,2808.0,2.0,Cash,2025-10-19,6
+39,Ahmed,Marriott,Mansoura,Double,Pending,5,813.0,1.0,Wallet,02/10/2025,3
+176,Youssef,HILTON,Mansoura,Deluxe,Confirmed,1,1794.0,4.0,Wallet,04/06/2025,4
+246,Mona,FourSeason,Asyut,Deluxe,Confirmed,3,2995.0,,Wallet,17/11/2025,3
+880,Mahmoud,Marriott,Giza,Deluxe,Pending,1,1812.0,3.0,Wallet,2025-04-19,3
+712,Hassan,hilton, Cairo ,Double,Confirmed,6,4845.0,4.0,CASH,03-28-2025,3
+802,Mariam,FourSeason,Cario,Double,Confirmed,8,3028.0,5.0,Crad,30/11/2025,3
+912,Laila,Marriot,Alexandria,Deluxe,Cancelled,8,-1000.0,3.0,card,08/11/2025,4
+155,Mohamed,Sherton,Cario,Single,Cancelled,8,856.0,4.0,Crad,2025-07-04,3
+288,Mohamed,FourSeason,Alexandria,Suite,Confirmed,5,1147.0,5.0,Card,11-24-2025,2
+626,Nour,Steigenberger,GIZA,Double,Pending,2,3250.0,1.0,Crad,17/01/2025,1
+889,Ahmed,Sherton,CAIRO,Suite,Cancelled,8,3353.0,4.0,Wallet,2025-12-04,1
+570,Mona,Sherton,,Double,Cancelled,1,3524.0,5.0,Cash,2025-10-26,1
+791,Ahmed,hilton,CAIRO,Deluxe,Cancelled,2,4745.0,4.0,wallet,12-11-2025,3
+18,Youssef,FourSeason,Asyut,Single,Confirmed,1,2375.0,1.0,Cash,10-29-2025,3
+128,Ali,Hilton, Cairo ,Deluxe,Confirmed,3,3614.0,5.0,Card,29/05/2025,5
+323,Aya,Marriott,GIZA,Suite,Cancelled,1,2672.0,2.0,Card,2025-06-13,6
+256,Hassan,hilton, Cairo ,Single,Cancelled,8,3112.0,1.0,card,04-16-2025,1
+701,Nour,Four Seasons,giza,Suite,Cancelled,10,1173.0,1.0,CASH,2025-03-11,2
+211,Ali,Hilton,CAIRO,Suite,Pending,2,4933.0,1.0,cash,04-22-2025,4
+191,Omar,Sherton,Asyut,Suite,Pending,8,4804.0,4.0,Crad,02-01-2025,2
+116,Mariam,Marriot,Cario,Deluxe,Confirmed,2,2261.0,4.0,wallet,11-02-2025,2
+657,Omar,Sheraton,GIZA,Double,Cancelled,3,2219.0,2.0,cash,2025-03-02,4
+607,Mahmoud,HILTON,Alexandria,Suite,Pending,3,4093.0,2.0,Cash,2025-05-21,2
+181,Ahmed,Hilton,Mansoura,Deluxe,Pending,8,2840.0,5.0,Cash,26/10/2025,1
+302,Ahmed,HILTON,giza,Double,Confirmed,5,2638.0,3.0,Wallet,10-31-2025,6
+807,Sara,Hilton,Giza,Suite,Confirmed,9,1443.0,2.0,card,2025-04-05,4
+758,Laila,Sherton,Alex,Double,Cancelled,5,2830.0,5.0,CASH,10-25-2025,6
+622,Ahmed,Hilton, Cairo ,Single,Cancelled,-2,3730.0,4.0,cash,03/01/2025,4
+782,Mohamed,hilton,giza,Suite,Pending,5,4208.0,3.0,Card,04-18-2025,6
+706,Mahmoud,Marriot,giza,Deluxe,Confirmed,4,2164.0,2.0,card,27/09/2025,3
+518,Sara,hilton,cairo,Suite,Confirmed,9,2759.0,1.0,card,2025-03-22,4
+373,Khaled,hilton,Alexandria,Single,Cancelled,7,4239.0,3.0,Wallet,17/02/2025,6
+46,Mona,Four Seasons,GIZA,Deluxe,Cancelled,7,2498.0,2.0,Cash,08-01-2025,1
+964,Mostafa,HILTON,Asyut,Double,Confirmed,1,1628.0,1.0,CASH,03-15-2025,4
+158,Mariam,,Cairo,Double,Confirmed,6,3040.0,5.0,Wallet,2025-08-23,5
+941,Mohamed,HILTON,CAIRO,Suite,Confirmed,3,529.0,2.0,Card,18/09/2025,5
+172,Mohamed,Sheraton,Mansoura,Double,Confirmed,6,2347.0,3.0,card,2025-01-29,1
+17,Aya,hilton, Cairo ,Deluxe,Confirmed,4,2340.0,1.0,Crad,09/06/2025,1
+512,Laila,Hilton,Asyut,Double,Cancelled,1,3312.0,1.0,card,2025-02-13,4
+49,Mariam,Four Seasons,giza,Suite,Pending,8,2459.0,3.0,wallet,01/09/2025,1
+192,Sara,Sherton,cairo,Suite,Pending,8,2075.0,,card,08-24-2025,5
+893,Mostafa,Hilton,Giza,Suite,Cancelled,3,929.0,1.0,Crad,2025-12-14,5
+516,Nour,Four Seasons,CAIRO,Single,Cancelled,8,4854.0,1.0,CASH,05-30-2025,2
+947,Mariam,Four Seasons,Alex,Deluxe,Confirmed,8,2398.0,4.0,Crad,23/04/2025,2
+731,Laila,FourSeason,Mansoura,Single,Cancelled,9,646.0,1.0,Wallet,2025-04-05,1
+481,Youssef,Steigenberger,CAIRO,Single,Confirmed,4,3652.0,4.0,Card,2025-08-29,6
+284,Mostafa,Steigenberger,Asyut,Double,Pending,7,2921.0,1.0,Card,01-14-2025,4
+938,Nour,Sherton,GIZA,Suite,Pending,6,3498.0,4.0,cash,2025-03-07,4
+698,Khaled,Sheraton, Cairo ,Suite,Pending,7,777.0,3.0,cash,2025-06-02,4
+226,Sara,HILTON,Cairo,Double,Pending,62,632.0,3.0,Wallet,15/04/2025,3
+27,Mona,,CAIRO,Suite,Cancelled,4,,2.0,card,2025-11-01,4
+830,Omar,hilton,CAIRO,Deluxe,Confirmed,2,1557.0,5.0,Wallet,2025-09-23,4
+438,Laila,hilton,CAIRO,Suite,Confirmed,3,3990.0,5.0,card,2025-12-02,3
+860,Mariam,Marriot,Mansoura,Deluxe,Pending,10,4439.0,1.0,Crad,14/07/2025,2
+365,Nour,Steigenberger,Cario,Single,Pending,1,1385.0,1.0,Cash,2025-11-30,6
+230,Youssef,Sherton, Cairo ,Suite,Confirmed,10,4458.0,4.0,Cash,2025-03-19,1
+38,Youssef,HILTON,cairo,Suite,Confirmed,5,3376.0,5.0,Wallet,01-13-2025,6
+670,Hassan,Four Seasons,giza,Double,Confirmed,2,932.0,1.0,wallet,09/05/2025,6
+236,Mostafa,Sherton,Alex,Single,Confirmed,6,628.0,2.0,CASH,17/12/2025,6
+375,Aya,Marriot,Alexandria,Deluxe,Cancelled,10,736.0,2.0,wallet,09-05-2025,4
+470,Ahmed,hilton,cairo,Deluxe,Cancelled,9,2731.0,5.0,wallet,2025-03-29,2
+102,Mostafa,hilton,,Suite,Confirmed,5,4447.0,3.0,Crad,03-09-2025,1
+688,Mariam,FourSeason,Asyut,Deluxe,Confirmed,2,1728.0,2.0,Cash,2025-11-27,2
+904,Mona,HILTON,Giza,Suite,Cancelled,7,1837.0,4.0,wallet,03-07-2025,1
+983,Nour,, Cairo ,Suite,Pending,1,-1000.0,2.0,Cash,02-12-2025,2
+913,Mostafa,Four Seasons,Mansoura,Single,Cancelled,7,3061.0,1.0,cash,09-24-2025,1
+195,Sara,Marriot,giza,Suite,Pending,8,2252.0,2.0,card,2026-01-01,5
+908,Ahmed,Marriott,CAIRO,Double,Cancelled,2,1511.0,2.0,card,26/04/2025,5
+918,Mostafa,Four Seasons,Cario,Single,Cancelled,5,4457.0,3.0,card,27/02/2025,2
+504,Khaled,Marriott,Alex,Suite,Confirmed,10,3625.0,1.0,Cash,12-26-2025,3
+987,Hassan,Sheraton,giza,Double,Cancelled,10,756.0,5.0,Wallet,2025-10-07,1
+883,Ali,Steigenberger,Giza,Single,Confirmed,6,2041.0,1.0,Crad,25/04/2025,2
+580,Ahmed,FourSeason,GIZA,Suite,Pending,10,2633.0,1.0,wallet,2025-05-29,5
+161,Nour,FourSeason,Alexandria,Suite,Cancelled,2,1155.0,3.0,card,2025-08-06,3
+681,Aya,Four Seasons,cairo,Deluxe,Pending,6,1865.0,5.0,card,02-21-2025,3
+163,Ali,HILTON,,Double,Confirmed,3,34218.0,1.0,CASH,2025-11-24,1
+747,Mariam,Marriot,Cario,Deluxe,Pending,2,1763.0,3.0,Crad,03-22-2025,2
+153,Aya,FourSeason, Cairo ,Single,Confirmed,8,4891.0,1.0,Card,03/05/2025,6
+894,Aya,HILTON,Asyut,Single,Confirmed,4,3749.0,4.0,card,2025-08-11,6
+827,Ali,Sherton,CAIRO,Double,Cancelled,2,3193.0,,wallet,15/04/2025,6
+803,Mohamed,FourSeason,giza,Double,Confirmed,4,4654.0,5.0,Cash,2025-07-08,4
+112,Sara,Hilton,Alexandria,Suite,Confirmed,3,3948.0,5.0,cash,05-02-2025,6
+227,Sara,Four Seasons,CAIRO,Double,Cancelled,9,3265.0,3.0,wallet,2025-03-20,6
+733,Aya,HILTON,Mansoura,Single,Confirmed,3,613.0,2.0,cash,12-11-2025,1
+104,Hassan,hilton,giza,Suite,Pending,7,-1000.0,1.0,Card,2025-10-02,4
+422,Khaled,Sheraton,GIZA,Deluxe,Cancelled,1,2292.0,4.0,Card,10-17-2025,1
+420,Nour,Four Seasons,Alex,Suite,Confirmed,8,4605.0,5.0,cash,18/03/2025,4
+998,Aya,Hilton,Alex,Deluxe,Confirmed,8,4962.0,1.0,wallet,2025-02-23,5
+587,Sara,Sherton,giza,Single,Confirmed,9,3398.0,4.0,card,07-15-2025,3
+828,Omar,Marriott,giza,Double,Confirmed,-2,4502.0,1.0,CASH,2025-06-05,2
+673,Nour,Marriot,cairo,Deluxe,Cancelled,8,794.0,1.0,CASH,2025-08-09,5
+120,Mona,Steigenberger,cairo,Single,Pending,9,2242.0,2.0,wallet,27/01/2025,2
+54,Aya,HILTON,GIZA,Double,Cancelled,3,4875.0,1.0,Wallet,19/07/2025,5
+152,Mohamed,FourSeason,Cario,Deluxe,Confirmed,5,2446.0,3.0,cash,2025-04-21,1
+404,Sara,Sherton,Giza,Single,Confirmed,9,4868.0,1.0,cash,2025-11-30,2
+741,Laila,hilton, Cairo ,Double,Pending,4,2813.0,1.0,wallet,12-11-2025,2
+208,Youssef,FourSeason,Cario,Double,Confirmed,6,4762.0,4.0,cash,10-08-2025,6
+659,Ahmed,Marriott,Mansoura,Single,Confirmed,2,2182.0,5.0,Card,02/03/2025,2
+897,Hassan,HILTON,Mansoura,Double,Confirmed,6,1020.0,5.0,CASH,03/04/2025,4
+810,Nour,,cairo,Double,Cancelled,8,2467.0,3.0,Crad,2025-12-13,6
+9,Mostafa,FourSeason,GIZA,Suite,Confirmed,8,3741.0,4.0,CASH,2025-02-03,3
+929,Youssef,HILTON,Asyut,Deluxe,Pending,2,4615.0,5.0,CASH,05-15-2025,2
+37,Nour,Hilton, Cairo ,Double,Confirmed,8,3364.0,3.0,Card,2025-12-26,2
+453,Youssef,Four Seasons,Asyut,Double,Pending,6,1777.0,1.0,cash,04/05/2025,1
+652,Ahmed,Steigenberger,,Single,Pending,4,2001.0,1.0,CASH,22/11/2025,5
+254,Laila,Sherton,Cario,Double,Cancelled,6,3704.0,4.0,CASH,04-24-2025,3
+304,Sara,HILTON,Giza,Suite,Confirmed,8,3025.0,4.0,card,19/08/2025,1
+794,Ali,Marriott,Cairo,Deluxe,Cancelled,1,3238.0,3.0,Card,18/06/2025,1
+572,Nour,HILTON,CAIRO,Deluxe,Pending,4,1920.0,4.0,CASH,06-12-2025,2
+624,Hassan,Steigenberger,Alexandria,Deluxe,Pending,10,699.0,4.0,wallet,2025-02-16,2
+755,Youssef,Marriott,Cario,Suite,Pending,6,1810.0,1.0,Cash,04/10/2025,5
+765,Mahmoud,Sheraton,Alexandria,Deluxe,Confirmed,5,2822.0,2.0,CASH,2025-09-06,6
+263,Mona,HILTON,CAIRO,Double,Cancelled,9,1919.0,5.0,CASH,2025-11-02,4
+611,Nour,Hilton,Cario,Double,Confirmed,2,4843.0,1.0,,04/06/2025,5
+298,Hassan,hilton,Alex,Deluxe,Confirmed,9,2508.0,2.0,Cash,2025-11-15,4
+415,Sara,Marriot, Cairo ,Suite,Pending,5,1748.0,5.0,Crad,2025-02-05,3
+151,Khaled,Sheraton,GIZA,Deluxe,Cancelled,10,543.0,1.0,Cash,08-30-2025,3
+836,Aya,Marriott,GIZA,Double,Cancelled,7,1493.0,3.0,cash,03/10/2025,1
+641,Hassan,hilton,Giza,Suite,Confirmed,10,-1000.0,5.0,Card,2025-11-13,3
+944,Khaled,Four Seasons,Cario,Single,Confirmed,6,3523.0,3.0,cash,2025-11-25,6
+551,Nour,Marriott, Cairo ,Double,Cancelled,8,2979.0,2.0,card,17/01/2025,2
+856,Mona,Sherton,Asyut,Double,Pending,2,3991.0,4.0,card,2025-02-16,2
+489,Sara,hilton,GIZA,Deluxe,Cancelled,10,1813.0,1.0,CASH,04-06-2025,4
+711,Mariam,HILTON,giza,Suite,Confirmed,9,836.0,5.0,CASH,14/11/2025,3
+148,Mohamed,Marriott,GIZA,Single,Cancelled,2,1813.0,3.0,,04/09/2025,5
+147,Mohamed,Sherton,CAIRO,Double,Confirmed,10,1633.0,3.0,Cash,25/05/2025,6
+966,Omar,Marriott,Asyut,Single,Confirmed,10,3911.0,2.0,CASH,17/03/2025,4
+989,Mariam,HILTON,Giza,Suite,Pending,8,3938.0,5.0,Card,2025-03-14,6
+787,Hassan,hilton,Cairo,Suite,Cancelled,10,2212.0,1.0,Card,2025-04-24,6
+660,Ahmed,Marriott,,Suite,Pending,6,3385.0,2.0,Card,10/12/2025,5
+349,Mariam,HILTON,CAIRO,Suite,Cancelled,5,2287.0,4.0,card,12-30-2025,6
+464,Aya,Sherton, Cairo ,Deluxe,Confirmed,7,2847.0,4.0,CASH,01/07/2025,2
+326,Ahmed,,,Single,Confirmed,6,1893.0,4.0,CASH,18/01/2025,6
+187,Hassan,FourSeason,Mansoura,Deluxe,Confirmed,6,3213.0,1.0,Wallet,09-18-2025,5
+124,Sara,Sheraton,cairo,Suite,Pending,6,1195.0,1.0,CASH,03/08/2025,2
+907,Mohamed,HILTON,Giza,Suite,Pending,2,3472.0,3.0,card,02-26-2025,2
+609,Mona,Steigenberger,CAIRO,Deluxe,Pending,3,2188.0,2.0,card,12-28-2025,5
+144,Mostafa,Sherton,Cairo,Suite,Pending,3,3586.0,2.0,CASH,10-04-2025,2
+752,Mostafa,Sherton,Mansoura,Deluxe,Cancelled,9,2993.0,,Crad,01-01-2026,1
+762,Nour,Sheraton,Alexandria,Double,Cancelled,8,1559.0,5.0,cash,09-08-2025,6
+198,Mahmoud,Steigenberger,,Suite,Pending,1,34218.0,5.0,Card,2025-11-30,5
+610,Youssef,Sheraton,Alex,Single,Pending,3,4595.0,5.0,cash,19/08/2025,6
+280,Ali,Four Seasons,CAIRO,Single,Pending,2,1345.0,3.0,Crad,09/03/2025,3
+294,Ahmed,Hilton,Asyut,Single,Cancelled,6,3637.0,2.0,CASH,2025-09-18,1
+884,Mona,Hilton,Mansoura,Single,Pending,9,2055.0,4.0,Wallet,10/06/2025,3
+401,Mahmoud,FourSeason,,Deluxe,Pending,1,-1000.0,3.0,wallet,2025-05-31,2
+123,Aya,HILTON,Giza,Double,Pending,1,1251.0,5.0,Card,03-15-2025,4
+184,Ali,Sheraton,Giza,Deluxe,Cancelled,6,3495.0,2.0,Card,12-15-2025,5
+203,Omar,Marriot,cairo,Double,Confirmed,5,3642.0,2.0,wallet,2025-02-18,3
+439,Mona,hilton,Alex,Suite,Pending,7,2168.0,4.0,wallet,02/10/2025,2
+247,Mahmoud,hilton, Cairo ,Suite,Cancelled,10,1615.0,3.0,Crad,14/11/2025,5
+416,Ahmed,hilton,Asyut,Double,Pending,7,2766.0,3.0,CASH,2025-08-08,6
+824,Nour,HILTON,Asyut,Deluxe,Cancelled,9,746.0,3.0,CASH,2025-06-10,5
+931,Mona,,Giza,Single,Cancelled,-2,4800.0,3.0,Card,2025-08-07,2
+961,Nour,HILTON,Cario,Deluxe,Pending,9,4535.0,5.0,Card,2025-12-01,4
+955,Sara,Steigenberger,,Deluxe,Pending,2,4528.0,2.0,cash,2025-07-17,2
+942,Mostafa,Sherton, Cairo ,Suite,Cancelled,4,2927.0,3.0,cash,2025-12-23,2
+130,Nour,FourSeason,CAIRO,Deluxe,Cancelled,62,,1.0,Crad,06-10-2025,2
+638,Omar,Sherton,Mansoura,Single,Confirmed,7,4591.0,2.0,wallet,08-18-2025,3
+403,Mariam,Hilton,,Suite,Pending,9,4150.0,4.0,Cash,10-04-2025,3
+412,Laila,hilton,Asyut,Deluxe,Pending,9,1666.0,2.0,CASH,04-18-2025,2
+818,Hassan,Sherton,Alex,Suite,Cancelled,8,4330.0,4.0,Wallet,2025-10-26,3
+736,Mona,Four Seasons,Asyut,Suite,Pending,7,917.0,3.0,Cash,11/01/2025,1
+968,Mostafa,Hilton,Alex,Double,Pending,3,589.0,4.0,Wallet,2025-03-21,6
+220,Nour,Sheraton,Cario,Deluxe,Confirmed,4,2963.0,2.0,wallet,18/03/2025,1
+642,Ali,Sherton, Cairo ,Single,Pending,7,2092.0,4.0,Crad,2025-04-11,5
+970,Omar,Four Seasons,CAIRO,Single,Confirmed,7,2004.0,5.0,cash,25/09/2025,6
+800,Mona,Four Seasons,Alex,Double,Pending,9,2599.0,3.0,Wallet,2026-01-01,4
+855,Hassan,Hilton,Giza,Deluxe,Confirmed,4,926.0,2.0,Card,2025-06-14,2
+975,Youssef,hilton,CAIRO,Suite,Confirmed,2,3214.0,4.0,cash,07-23-2025,5
+625,Omar,hilton,giza,Deluxe,Pending,1,1079.0,4.0,Crad,27/12/2025,5
+891,Khaled,Steigenberger, Cairo ,Double,Pending,3,4119.0,4.0,card,2025-10-25,2
+808,Mona,hilton,Cairo,Single,Confirmed,4,2827.0,2.0,Card,04-10-2025,3
+387,Mahmoud,Sheraton,GIZA,Double,Pending,3,1348.0,4.0,Crad,09-05-2025,5
+948,Hassan,Sheraton, Cairo ,Double,Confirmed,4,4518.0,2.0,card,2025-09-03,1
+510,Ali,HILTON,CAIRO,Suite,Cancelled,4,3127.0,3.0,Cash,2025-10-22,3
+268,Khaled,Four Seasons,Mansoura,Single,Cancelled,5,3355.0,1.0,wallet,02-22-2025,1
+869,Laila,Sheraton,Asyut,Deluxe,Confirmed,9,1403.0,4.0,Card,2025-07-11,2
+442,Ahmed,Marriott,Alexandria,Deluxe,Pending,7,1222.0,1.0,card,07-19-2025,2
+497,Mohamed,Sherton,CAIRO,Single,Pending,10,3432.0,4.0,Wallet,2025-11-17,1
+113,Hassan,hilton,Cario,Single,Cancelled,9,2314.0,5.0,Cash,02/02/2025,6
+692,Mohamed,Marriott,Cario,Suite,Cancelled,2,2450.0,5.0,cash,10-20-2025,3
+233,Nour,Marriot,Alex,Double,Pending,4,2957.0,1.0,Cash,10/02/2025,1
+923,Ali,Marriot,giza,Deluxe,Confirmed,3,3397.0,4.0,Cash,02/10/2025,3
+608,Mona,HILTON,Alexandria,Single,Cancelled,2,,1.0,CASH,02-21-2025,1
+672,Aya,Marriot, Cairo ,Suite,Pending,6,4928.0,5.0,Cash,14/04/2025,1
+374,Aya,Sheraton,Giza,Double,Pending,1,34218.0,1.0,Wallet,02/09/2025,5
+664,Hassan,hilton,GIZA,Suite,Pending,1,1173.0,3.0,wallet,2025-09-24,1
+896,Ali,Marriott, Cairo ,Double,Confirmed,10,4428.0,3.0,cash,2025-03-03,5
+234,Nour,Sherton, Cairo ,Single,Pending,1,1903.0,1.0,wallet,27/07/2025,4
+833,Sara,FourSeason, Cairo ,Deluxe,Cancelled,10,820.0,1.0,card,05-07-2025,6
+677,Mahmoud,FourSeason,Cairo,Suite,Cancelled,2,4007.0,3.0,Crad,07/07/2025,4
+318,Youssef,Sheraton,cairo,Double,Cancelled,1,679.0,2.0,CASH,06-19-2025,1
+649,Ahmed,Marriott,Mansoura,Deluxe,Confirmed,-2,3463.0,5.0,wallet,2025-11-27,5
+411,Omar,Marriott,Cairo,Single,Pending,10,3728.0,5.0,cash,10-11-2025,3
+953,Hassan,Sheraton,Asyut,Single,Pending,5,4953.0,1.0,Cash,07/06/2025,1
+710,Ahmed,Hilton,cairo,Double,Cancelled,6,872.0,1.0,card,02-18-2025,5
+359,Hassan,Steigenberger,Asyut,Double,Pending,3,4510.0,1.0,CASH,2025-01-30,5
+259,Hassan,FourSeason,CAIRO,Deluxe,Confirmed,4,2185.0,3.0,cash,2025-11-11,5
+745,Khaled,Sherton,Alex,Single,Pending,1,4086.0,4.0,cash,2025-05-17,1
+628,Omar,hilton,Asyut,Single,Pending,8,2218.0,2.0,Crad,2025-12-30,3
+633,Aya,Hilton,Mansoura,Double,Confirmed,1,,5.0,Crad,08-16-2025,4
+283,Nour,hilton,Alexandria,Double,Cancelled,2,2532.0,5.0,card,16/07/2025,6
+377,Mohamed,FourSeason,Giza,Deluxe,Pending,4,4447.0,3.0,Wallet,06-23-2025,2
+385,Youssef,Marriot,Asyut,Suite,Confirmed,7,-1000.0,5.0,cash,03/03/2025,4
+225,Sara,Steigenberger,Mansoura,Suite,Pending,8,4317.0,1.0,wallet,10-01-2025,3
+637,Mariam,hilton,Alexandria,Double,Pending,1,3096.0,3.0,CASH,06/03/2025,3
+895,Aya,HILTON,GIZA,Single,Cancelled,7,2754.0,4.0,Crad,2025-11-02,1
+473,Khaled,Sheraton,cairo,Suite,Cancelled,9,568.0,4.0,wallet,01-01-2025,3
+348,Mostafa,Sheraton,giza,Double,Pending,1,2333.0,3.0,card,05/01/2025,6
+506,Omar,hilton,Cario,Double,Confirmed,1,3718.0,4.0,cash,10-04-2025,2
+640,Laila,Marriott,GIZA,Deluxe,Confirmed,3,1457.0,3.0,Cash,15/08/2025,4
+688,Mariam,FourSeason,Asyut,Deluxe,Confirmed,2,1728.0,2.0,Cash,2025-11-27,2
+798,Mahmoud,HILTON,Asyut,Single,Cancelled,7,4302.0,4.0,cash,02-19-2025,3
+986,Ali,hilton,cairo,Deluxe,Confirmed,8,1436.0,3.0,wallet,25/07/2025,1
+960,Mahmoud,HILTON,cairo,Suite,Cancelled,7,4442.0,4.0,Crad,2025-03-07,2
+620,Ali,HILTON,Cario,Deluxe,Confirmed,10,4378.0,4.0,card,2025-10-11,1
+909,Mohamed,hilton,GIZA,Suite,Pending,5,1311.0,1.0,CASH,2025-09-08,3
+852,Hassan,Steigenberger,Asyut,Double,Cancelled,4,810.0,2.0,wallet,12/03/2025,6
+646,Ali,Hilton,CAIRO,Suite,Cancelled,3,4285.0,5.0,CASH,30/10/2025,2
+900,Youssef,Sheraton,Giza,Suite,Confirmed,2,1521.0,5.0,card,03-07-2025,3
+557,Mohamed,Marriott,Asyut,Suite,Pending,6,2720.0,,card,11-15-2025,5
+884,Mona,Hilton,Mansoura,Single,Pending,9,2055.0,4.0,Wallet,10/06/2025,3
+578,Mohamed,FourSeason,Giza,Double,Cancelled,2,4917.0,5.0,card,2025-09-22,5
+796,Ahmed,Hilton,CAIRO,Suite,Pending,2,1544.0,1.0,wallet,2025-03-05,1
+86,Youssef,Marriott, Cairo ,Single,Pending,62,4582.0,3.0,card,2025-07-28,4
+243,Sara,Sherton,Giza,Suite,Cancelled,1,2890.0,4.0,Wallet,2025-01-14,1
+699,Nour,hilton,GIZA,Deluxe,Confirmed,3,2637.0,5.0,cash,08-30-2025,3
+928,Ali,HILTON,Asyut,Double,Pending,9,2030.0,2.0,card,25/05/2025,1
+160,Hassan,HILTON,cairo,Double,Cancelled,8,3509.0,5.0,card,07-24-2025,1
+525,Hassan,hilton,Alexandria,Deluxe,Cancelled,8,34218.0,2.0,Card,09-15-2025,2
+36,Mostafa,HILTON,Cairo,Double,Pending,6,3872.0,2.0,card,2025-03-25,2
+541,Khaled,Steigenberger,cairo,Deluxe,Pending,4,2212.0,5.0,Cash,03-04-2025,1
+171,Ali,Marriot, Cairo ,Suite,Confirmed,9,1990.0,2.0,Wallet,06-12-2025,5
+655,Laila,Sherton,Cario,Single,Cancelled,8,1125.0,1.0,CASH,10-14-2025,1
+945,Laila,Sheraton,CAIRO,Suite,Cancelled,1,585.0,3.0,Card,09/10/2025,6
+911,Omar,Sheraton,Alexandria,Deluxe,Pending,5,933.0,3.0,Card,09-20-2025,6
+901,Nour,,Asyut,Suite,Confirmed,9,2903.0,5.0,wallet,2025-10-06,2
+738,Mohamed,Hilton,CAIRO,Suite,Pending,2,2694.0,4.0,wallet,2026-01-01,1
+734,Khaled,Hilton,Asyut,Deluxe,Pending,3,2480.0,4.0,Card,2025-12-23,1
+96,Mona,Four Seasons, Cairo ,Double,Confirmed,8,,4.0,,09/11/2025,6
+564,Mahmoud,Steigenberger,Cario,Deluxe,Cancelled,10,3886.0,2.0,Card,2025-11-29,5
+241,Nour,Sheraton,GIZA,Deluxe,Cancelled,6,1372.0,1.0,Cash,2025-05-18,3
+743,Sara,Steigenberger,cairo,Double,Confirmed,9,761.0,1.0,Crad,2025-01-25,4
+864,Hassan,Hilton,cairo,Single,Pending,3,,5.0,wallet,2025-05-07,6
+575,Mona,Sheraton, Cairo ,Deluxe,Pending,8,3651.0,3.0,Card,06/11/2025,2
+691,Mariam,Marriott,CAIRO,Suite,Pending,2,3751.0,2.0,Card,06-10-2025,1
+461,Mohamed,hilton, Cairo ,Suite,Cancelled,9,890.0,4.0,cash,11-19-2025,6
+554,Nour,Sherton,Giza,Single,Cancelled,1,1213.0,3.0,wallet,19/01/2025,1
+858,Nour,HILTON,Alexandria,Deluxe,Cancelled,7,,5.0,Wallet,10/02/2025,2
+974,Mona,Marriot,Cairo,Single,Cancelled,2,3028.0,1.0,Crad,2025-10-17,3
+207,Khaled,Marriott,Cario,Deluxe,Pending,6,1139.0,5.0,cash,12-15-2025,1
+393,Mahmoud,Steigenberger,Asyut,Single,Cancelled,8,1339.0,5.0,Card,02-01-2025,6
+795,Sara,Hilton,cairo,Double,Confirmed,10,4092.0,1.0,wallet,2025-08-31,5
+871,Ali,Steigenberger,Giza,Suite,Confirmed,10,2423.0,4.0,wallet,13/02/2025,6
+398,Laila,Sheraton,Cairo,Double,Cancelled,10,916.0,5.0,card,19/06/2025,4
+767,Mahmoud,HILTON, Cairo ,Double,Confirmed,9,4275.0,4.0,wallet,20/08/2025,2
+902,Laila,hilton,Cario,Suite,Pending,9,4682.0,2.0,cash,23/10/2025,6
+218,Aya,Sherton,Asyut,Deluxe,Cancelled,5,999.0,5.0,CASH,2025-06-04,6
+5,Khaled,,cairo,Double,Pending,2,875.0,2.0,card,10/10/2025,1
+769,Mariam,Marriott,Alexandria,Single,Pending,5,1514.0,5.0,cash,08-15-2025,2
+643,Ahmed,hilton,CAIRO,Double,Pending,7,,4.0,,11-06-2025,1
+952,Laila,hilton,GIZA,Single,Confirmed,3,4435.0,5.0,wallet,02-24-2025,2
+613,Mostafa,Hilton,Cairo,Suite,Cancelled,4,4060.0,3.0,Crad,03-23-2025,5
+739,Aya,hilton, Cairo ,Deluxe,Confirmed,3,2859.0,2.0,wallet,09-11-2025,3
+547,Khaled,hilton,giza,Deluxe,Cancelled,1,1612.0,4.0,CASH,10/04/2025,6
+726,Aya,Sherton,Giza,Suite,Cancelled,7,1148.0,4.0,card,09-27-2025,2
+972,Sara,FourSeason,cairo,Single,Confirmed,5,,5.0,cash,2025-02-23,1
+684,Aya,Steigenberger,Cario,Suite,Cancelled,9,3066.0,2.0,Wallet,2025-06-27,4
+99,Mariam,Steigenberger,Cairo,Deluxe,Cancelled,1,901.0,5.0,wallet,07-03-2025,3
+805,Mona,Steigenberger,CAIRO,Suite,Confirmed,2,4221.0,,wallet,17/10/2025,2
+728,Mohamed,HILTON,CAIRO,Single,Cancelled,10,,3.0,card,2025-09-20,5
+574,Laila,Marriot,giza,Deluxe,Confirmed,2,1624.0,4.0,wallet,2025-01-09,6
+407,Mona,Four Seasons,Mansoura,Deluxe,Cancelled,8,3813.0,4.0,Crad,2025-10-13,1
+503,Nour,FourSeason,Asyut,Single,Pending,6,-1000.0,2.0,wallet,02-17-2025,6
+48,Mohamed,FourSeason,cairo,Deluxe,Pending,9,3995.0,5.0,wallet,12-08-2025,2
+33,Mariam,Sheraton,GIZA,Deluxe,Pending,7,579.0,1.0,cash,03-08-2025,-1
+780,Khaled,HILTON,cairo,Double,Pending,9,34218.0,1.0,CASH,03/11/2025,6
+840,Hassan,,Alexandria,Double,Confirmed,10,1323.0,2.0,card,2025-08-13,1
+201,Youssef,Marriott,cairo,Double,Pending,8,2607.0,2.0,Cash,28/08/2025,6
+135,Hassan,Marriott, Cairo ,Deluxe,Pending,5,2750.0,5.0,Cash,2025-06-11,3
+28,Aya,Steigenberger, Cairo ,Suite,Confirmed,1,4254.0,5.0,cash,03-09-2025,1
+934,Mariam,Marriot,Mansoura,Single,Cancelled,3,2566.0,4.0,Crad,2025-06-14,3
+231,Nour,Hilton,Cairo,Suite,Pending,5,640.0,5.0,Wallet,09-30-2025,2
+490,Mohamed,hilton, Cairo ,Single,Pending,9,3605.0,2.0,Cash,01/06/2025,5
+773,Omar,Steigenberger,Alexandria,Double,Cancelled,2,1763.0,3.0,Wallet,02-20-2025,6
+379,Sara,Steigenberger,Cairo,Double,Pending,7,3803.0,2.0,cash,2025-06-14,4
+289,Nour,FourSeason,giza,Single,Cancelled,7,2454.0,1.0,Card,02/10/2025,1
+419,Mahmoud,FourSeason,Asyut,Single,Pending,5,4952.0,5.0,wallet,24/10/2025,6
+675,Aya,,giza,Deluxe,Cancelled,9,1780.0,5.0,Cash,12/12/2025,4
+392,Nour,Sheraton,Cairo,Single,Confirmed,5,1818.0,,card,2025-02-24,2
+593,Nour,HILTON,cairo,Single,Cancelled,5,1957.0,4.0,cash,2025-05-22,4
+499,Sara,hilton,CAIRO,Deluxe,Pending,6,-1000.0,5.0,Card,06-11-2025,4
+139,Mona,Sheraton,cairo,Suite,Cancelled,7,3848.0,3.0,Cash,09-26-2025,6
+63,Mona,Steigenberger,cairo,Double,Confirmed,5,4192.0,2.0,wallet,08-12-2025,5
+472,Youssef,Marriott, Cairo ,Suite,Cancelled,7,2628.0,2.0,card,09-04-2025,1
+648,Omar,Steigenberger,Mansoura,Deluxe,Confirmed,5,3917.0,2.0,wallet,2025-01-14,6
+129,Mahmoud,hilton,Giza,Deluxe,Pending,1,4073.0,1.0,wallet,10-14-2025,1
+140,Ali,hilton,Giza,Deluxe,Cancelled,5,1731.0,3.0,cash,28/11/2025,5
+521,Mahmoud,Four Seasons,Alexandria,Suite,Pending,9,1607.0,4.0,CASH,10-05-2025,6
+839,Laila,Sheraton,cairo,Deluxe,Cancelled,8,1058.0,1.0,Card,2025-05-09,6
+372,Khaled,Sheraton,giza,Double,Cancelled,6,4085.0,5.0,card,2025-01-24,6
+65,Mostafa,FourSeason,GIZA,Suite,Pending,1,4732.0,2.0,cash,24/06/2025,2
+813,Sara,Four Seasons,Cairo,Suite,Confirmed,9,4505.0,2.0,cash,2025-05-31,4
+15,Mostafa,hilton,Mansoura,Double,Confirmed,4,1145.0,1.0,wallet,2025-01-10,1
+157,Khaled,Sheraton,giza,Deluxe,Pending,8,34218.0,2.0,cash,07/10/2025,6
+41,Aya,Four Seasons,cairo,Deluxe,Confirmed,6,3071.0,1.0,card,09-24-2025,5
+493,Youssef,Marriott, Cairo ,Double,Confirmed,1,3683.0,4.0,card,2025-04-02,1
+380,Hassan,Marriott, Cairo ,Deluxe,Cancelled,2,4574.0,1.0,cash,08-16-2025,4
+188,Khaled,Hilton,Alex,Deluxe,Cancelled,10,2364.0,1.0,wallet,06-07-2025,2
+764,Mona,Steigenberger,Cairo,Double,Confirmed,6,2997.0,3.0,card,03/03/2025,3
+217,Youssef,Hilton,Alexandria,Suite,Confirmed,10,3112.0,5.0,Crad,04-30-2025,2
+922,Omar,,Asyut,Deluxe,Cancelled,6,2951.0,3.0,Wallet,2025-09-07,2
+792,Mostafa,Four Seasons,Cairo,Suite,Cancelled,9,4177.0,3.0,Cash,2025-09-22,4
+53,Mohamed,Sherton,,Double,Cancelled,4,2735.0,4.0,,19/07/2025,1
+879,Mariam,Sherton, Cairo ,Double,Cancelled,2,4449.0,5.0,Card,2025-09-12,2
+338,Omar,FourSeason,Alex,Single,Confirmed,10,1327.0,3.0,Crad,2025-08-01,4
+749,Laila,HILTON,cairo,Double,Confirmed,9,3954.0,2.0,CASH,17/05/2025,4
+720,Aya,Marriot, Cairo ,Suite,Pending,1,3198.0,1.0,wallet,08-24-2025,3
+725,Nour,HILTON,Giza,Single,Pending,6,4297.0,,CASH,2025-11-11,4
+296,Mohamed,Hilton,Alexandria,Double,Pending,1,3784.0,1.0,wallet,2025-07-10,3
+702,Mahmoud,Sheraton,Alex,Deluxe,Cancelled,8,4418.0,2.0,card,09-22-2025,2
+252,Nour,Sherton,Cairo,Suite,Pending,9,1196.0,,Card,09-17-2025,6
+727,Mostafa,Steigenberger,Asyut,Deluxe,Cancelled,10,890.0,5.0,cash,03-07-2025,1
+462,Youssef,Steigenberger, Cairo ,Single,Cancelled,-2,2628.0,3.0,Crad,2025-03-25,5
+456,Khaled,Sheraton, Cairo ,Single,Pending,9,4268.0,3.0,Cash,27/06/2025,1
+271,Khaled,,giza,Single,Confirmed,7,985.0,3.0,CASH,21/10/2025,6
+816,Ahmed,Four Seasons,Asyut,Double,Cancelled,4,3743.0,2.0,card,10-26-2025,4
+863,Mahmoud,hilton,Cario,Deluxe,Pending,6,972.0,4.0,Wallet,12/08/2025,6
+270,Mona,hilton,Cario,Suite,Pending,9,1879.0,3.0,card,2025-04-16,3
+202,Mona,Four Seasons,Alexandria,Deluxe,Cancelled,9,3186.0,1.0,Wallet,22/06/2025,6
+162,Laila,HILTON,Alexandria,Deluxe,Cancelled,8,846.0,3.0,Wallet,08-17-2025,3
+556,Sara,Marriot,giza,Single,Cancelled,3,1790.0,3.0,cash,05-22-2025,1
+730,Sara,FourSeason,GIZA,Deluxe,Pending,8,2671.0,3.0,CASH,27/12/2025,2
+402,Mostafa,FourSeason,Asyut,Single,Pending,6,,1.0,Wallet,11-25-2025,3
+703,Khaled,hilton,Mansoura,Double,Confirmed,7,3511.0,2.0,Wallet,12-18-2025,4
+477,Mariam,Marriott,giza,Deluxe,Pending,8,2729.0,5.0,wallet,2025-04-04,2
+822,Ahmed,Steigenberger,Mansoura,Suite,Cancelled,7,597.0,4.0,CASH,06/10/2025,4
+772,Nour,Sheraton,CAIRO,Single,Pending,6,3629.0,3.0,cash,12/01/2025,1
+106,Ahmed,Steigenberger, Cairo ,Single,Confirmed,4,4903.0,2.0,,2025-03-13,4
+566,Omar,Marriott,GIZA,Deluxe,Confirmed,10,4292.0,3.0,cash,2025-12-22,4
+390,Aya,hilton,giza,Double,Pending,3,4627.0,5.0,Crad,01/01/2026,6
+2,Youssef,Four Seasons,Cario,Single,Pending,4,4964.0,4.0,Card,2025-01-16,4
+995,Ahmed,hilton,cairo,Single,Cancelled,5,4613.0,1.0,wallet,12-14-2025,6
+371,Ahmed,Marriott,Alexandria,Single,Cancelled,6,-1000.0,4.0,cash,16/05/2025,1
+562,Sara,hilton, Cairo ,Deluxe,Confirmed,2,4393.0,1.0,Crad,12-25-2025,4
+932,Hassan,,Cario,Deluxe,Pending,1,2992.0,1.0,card,22/06/2025,3
+81,Nour,Marriot,Giza,Deluxe,Cancelled,7,3230.0,,cash,04-03-2025,2
+206,Omar,Marriot,GIZA,Suite,Cancelled,9,4357.0,5.0,Card,10/03/2025,2
+35,Aya,Four Seasons,giza,Single,Cancelled,9,3829.0,5.0,CASH,2025-07-03,2
+943,Mohamed,Four Seasons,Mansoura,Single,Pending,3,2775.0,,card,2025-04-25,1
+776,Nour,Marriott,Mansoura,Single,Cancelled,8,3834.0,1.0,wallet,09-18-2025,1
+509,Mona,Four Seasons,Cario,Double,Confirmed,2,2681.0,4.0,Crad,07-22-2025,6
+428,Aya,Marriot, Cairo ,Double,Pending,3,3866.0,1.0,Card,28/02/2025,1
+455,Mariam,HILTON,Asyut,Double,Confirmed,9,3966.0,4.0,Cash,04-04-2025,5
+903,Ahmed,Four Seasons,Alexandria,Suite,Confirmed,3,2269.0,5.0,Crad,2025-01-23,3
+367,Aya,Sherton,Mansoura,Double,Cancelled,2,4690.0,,cash,2025-12-05,3
+92,Hassan,Steigenberger,cairo,Deluxe,Pending,2,3191.0,5.0,Wallet,2025-03-21,3
+340,Laila,HILTON,Cairo,Deluxe,Cancelled,4,903.0,4.0,card,11-08-2025,3
+898,Nour,Sherton,Cario,Deluxe,Confirmed,9,4915.0,1.0,Card,2025-12-25,6
+565,Nour,Marriott,cairo,Double,Pending,10,4031.0,4.0,Crad,23/03/2025,5
+346,Mohamed,hilton,cairo,Double,Cancelled,2,2835.0,1.0,Wallet,08-31-2025,1
+777,Youssef,Hilton,Mansoura,Single,Confirmed,9,1528.0,3.0,Wallet,07-28-2025,4
+242,Mahmoud,Steigenberger,Giza,Double,Confirmed,3,4030.0,4.0,Wallet,16/08/2025,1
+14,Youssef,Sheraton,cairo,Double,Pending,9,504.0,5.0,Crad,09-17-2025,4
+316,Sara,hilton,Alex,Single,Pending,6,1664.0,5.0,Card,05-02-2025,4
+601,Hassan,HILTON,Giza,Suite,Cancelled,9,4180.0,1.0,Cash,2025-10-31,3
+388,Mona,Four Seasons,Mansoura,Deluxe,Cancelled,5,4209.0,2.0,,16/07/2025,4
+274,Ali,Marriot,giza,Suite,Confirmed,9,3758.0,2.0,Wallet,01-02-2025,2
+167,Ali,Sheraton,Giza,Deluxe,Confirmed,8,1219.0,3.0,Crad,2025-09-09,6
+841,Nour,Sheraton,Giza,Single,Pending,5,1757.0,4.0,Crad,10-01-2025,2
+21,Ali,Hilton,CAIRO,Suite,Confirmed,4,2069.0,2.0,wallet,12-01-2025,2
+647,Mariam,Sherton, Cairo ,Single,Cancelled,-2,,,wallet,06/04/2025,2
+819,Mariam,HILTON,Cairo,Double,Cancelled,4,2675.0,1.0,Crad,12/09/2025,1
+485,Ahmed,FourSeason,GIZA,Deluxe,Pending,10,1769.0,3.0,cash,2025-05-05,2
+500,Mariam,hilton, Cairo ,Deluxe,Cancelled,1,783.0,3.0,Cash,10-09-2025,5
+505,Nour,Marriott,Asyut,Single,Pending,7,943.0,3.0,Cash,28/06/2025,3
+832,Laila,Marriot,Mansoura,Double,Confirmed,3,4151.0,1.0,Wallet,04-14-2025,5
+244,Mona,Sherton,Alexandria,Deluxe,Confirmed,3,2702.0,3.0,card,2025-10-14,4
+567,Nour,Marriott,Alex,Single,Pending,10,,3.0,wallet,01/04/2025,6
+876,Khaled,Marriot,Cario,Deluxe,Pending,4,525.0,3.0,Cash,12-18-2025,-1
+563,Mariam,hilton,Alex,Double,Pending,2,3823.0,1.0,Crad,2025-08-25,5
+77,Mahmoud,FourSeason,giza,Double,Cancelled,2,4961.0,2.0,CASH,30/04/2025,3
+687,Omar,Steigenberger,CAIRO,Deluxe,Cancelled,2,2167.0,4.0,card,2025-03-17,3
+958,Sara,Steigenberger,GIZA,Single,Confirmed,3,1700.0,3.0,,09-13-2025,4
+190,Sara,HILTON,Alexandria,Deluxe,Pending,4,3861.0,5.0,wallet,10/01/2025,6
+783,Youssef,Marriot,Alex,Suite,Confirmed,3,516.0,5.0,wallet,14/06/2025,1
+976,Mona,HILTON, Cairo ,Single,Cancelled,3,1741.0,4.0,cash,2025-03-18,6
+700,Laila,Sherton,GIZA,Suite,Cancelled,1,926.0,2.0,wallet,08-04-2025,6
+476,Mahmoud,FourSeason,GIZA,Suite,Cancelled,9,2702.0,4.0,Card,05-03-2025,1
+682,Hassan,Marriott,Cario,Double,Cancelled,5,889.0,3.0,Wallet,2025-08-12,2
+511,Mona,Marriot,Alex,Double,Cancelled,1,2412.0,2.0,Crad,28/03/2025,2
+59,Laila,Marriott,Alexandria,Suite,Confirmed,10,710.0,3.0,Wallet,11-07-2025,4
+475,Youssef,Sheraton,GIZA,Deluxe,Cancelled,4,2654.0,1.0,Wallet,12/08/2025,6
+561,Aya,Marriot, Cairo ,Double,Confirmed,3,2613.0,3.0,Wallet,22/08/2025,2
+857,Nour,Sheraton,Alex,Double,Cancelled,5,4172.0,2.0,card,2025-04-12,4
+748,Hassan,HILTON,Cairo,Double,Cancelled,6,2849.0,5.0,CASH,2025-03-04,1
+253,Omar,FourSeason,Cairo,Deluxe,Cancelled,7,1367.0,1.0,cash,07/12/2025,3
+22,Mariam,Marriot,Asyut,Single,Cancelled,9,1302.0,1.0,Cash,2025-08-05,1
+460,Youssef,Sheraton,GIZA,Double,Cancelled,1,1946.0,4.0,wallet,10/08/2025,2
+277,Khaled,Steigenberger,Giza,Suite,Cancelled,2,3546.0,2.0,Cash,2025-06-04,4
+956,Sara,Marriott,Alex,Suite,Confirmed,6,1194.0,1.0,CASH,22/02/2025,2
+386,Mona,Sherton,Alexandria,Deluxe,Confirmed,9,897.0,5.0,Wallet,08-23-2025,5
+806,Youssef,Four Seasons, Cairo ,Double,Confirmed,8,3215.0,4.0,Card,01-02-2025,4
+344,Khaled,,Asyut,Single,Cancelled,1,3452.0,2.0,card,2025-04-09,3
+770,Mona,Hilton,Alex,Double,Cancelled,9,652.0,1.0,CASH,11-13-2025,1
+131,Khaled,hilton,Giza,Deluxe,Confirmed,4,4069.0,5.0,Wallet,13/11/2025,5
+872,Ahmed,Steigenberger,Cairo,Single,Confirmed,4,4778.0,1.0,Wallet,2025-02-21,5
+88,Mostafa,Sherton,Mansoura,Single,Cancelled,5,4511.0,2.0,wallet,01/08/2025,5
+331,Mariam,HILTON, Cairo ,Deluxe,Pending,5,,5.0,Wallet,2025-08-31,2
+467,Khaled,Hilton,Alexandria,Double,Pending,5,1155.0,2.0,CASH,2025-03-27,4
+122,Mariam,Hilton,Alexandria,Suite,Pending,5,,3.0,Cash,12-03-2025,2
+861,Omar,,Cairo,Single,Pending,6,4525.0,,Wallet,2025-08-29,4
